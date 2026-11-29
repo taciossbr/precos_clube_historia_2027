@@ -84,6 +84,12 @@
         "preco": 51.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Roma%3A%20A%20Hist%C3%B3ria%20de%20um%20Imp%C3%A9rio&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-11-28T21:48:52-03:00",
+        "preco": 46.26,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8531613930"
       }
     ],
     "por_plataforma": {
@@ -330,6 +336,12 @@
         "preco": 24.85,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-11-28T21:48:52-03:00",
+        "preco": 42.17,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/livro/alexandre-e-cesar-0B0-5297-000-BK"
       }
     ],
     "por_plataforma": {
@@ -668,6 +680,12 @@
         "preco": 84.75,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
+      },
+      {
+        "timestamp": "2026-11-28T21:48:52-03:00",
+        "preco": 78.99,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8527302829"
       }
     ],
     "por_plataforma": {
@@ -1544,6 +1562,12 @@
         "preco": 98.5,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+      },
+      {
+        "timestamp": "2026-11-28T21:48:52-03:00",
+        "preco": 75.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
       }
     ],
     "por_plataforma": {
@@ -1628,6 +1652,11 @@
         {
           "timestamp": "2026-11-28T14:05:12-03:00",
           "preco": 98.5,
+          "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+        },
+        {
+          "timestamp": "2026-11-28T21:48:52-03:00",
+          "preco": 75.0,
           "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
         }
       ]
@@ -1714,6 +1743,11 @@
         {
           "timestamp": "2026-11-28T14:05:12-03:00",
           "preco": 98.5,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-11-28T21:48:52-03:00",
+          "preco": 75.0,
           "plataforma": "estante_virtual"
         }
       ]
@@ -2220,6 +2254,12 @@
         "preco": 70.9,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/os-mitos-maias-NVV-7604-000-BK"
+      },
+      {
+        "timestamp": "2026-11-28T21:48:52-03:00",
+        "preco": 44.82,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0GH289VSL"
       }
     ],
     "por_plataforma": {

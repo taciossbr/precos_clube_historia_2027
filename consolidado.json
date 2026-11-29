@@ -1,9 +1,9 @@
 {
-  "ultima_atualizacao": "2026-11-28T14:05:12-03:00",
+  "ultima_atualizacao": "2026-11-28T21:48:52-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 11,
-    "produtos_com_falha": 12
+    "produtos_com_falha": 11
   },
   "produtos": [
     {
@@ -12,19 +12,21 @@
       "prioridade": 1,
       "porcentagem_alvo": 0.1,
       "alvo_real": 55,
-      "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
+      "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 1,
+      "contador_falhas": 0,
       "metricas_atuais": {
-        "menor_preco_geral": 51.0,
-        "plataforma_vencedora": "estante_virtual",
-        "media": 51.0,
-        "mediana": 51.0,
+        "menor_preco_geral": 46.26,
+        "plataforma_vencedora": "amazon",
+        "media": 49.09,
+        "mediana": 50.0,
         "mediana_por_plataforma": {
+          "amazon": 46.26,
+          "mercado_livre": 50.0,
           "estante_virtual": 51.0
         },
         "mediana_amazon_referencia": 46.26,
-        "mediana_amazon_referencia_em": "2026-11-27T23:09:09-03:00"
+        "mediana_amazon_referencia_em": "2026-11-28T21:48:52-03:00"
       },
       "links": [
         {
@@ -32,28 +34,79 @@
           "url": "https://www.amazon.com.br/dp/8531613930",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 46.26,
+          "titulo": "Roma: A história de um império",
+          "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 0,
+          "erro": null
         },
         {
           "plataforma": "mercado_livre",
           "url": "https://lista.mercadolivre.com.br/roma%3A-a-hist%C3%B3ria-de-um-imp%C3%A9rio-%E2%80%94-greg-woolf",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 50.0,
+          "titulo": "Roma: A Historia De Um Imperio - Greg Woolf",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 50.0,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Roma - Woolf, Greg - Grupo Editorial Pensamento - Capa Mole",
+              "valor_sem_frete": 66.26,
+              "preco_total": 66.26,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-woolf-greg-grupo-editorial-pensamento-capa-mole/p/MLB19420742#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=83ef68c2-c41f-414c-b7d1-591164566e31&overlay_label_capability=not_apply&wid=MLB3596518069&sid=search"
+            },
+            {
+              "titulo": "Roma - A Historia De Um Imperio - Woolf, Greg - Cultrix",
+              "valor_sem_frete": 374.25,
+              "preco_total": 374.25,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-a-historia-de-um-imperio-woolf-greg-cultrix/up/MLBU4093105020#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=83ef68c2-c41f-414c-b7d1-591164566e31&overlay_label_capability=not_apply&wid=MLB6949526840&sid=search"
+            },
+            {
+              "titulo": "Roma: A Historia De Um Imperio - Greg Woolf",
+              "valor_sem_frete": 50.0,
+              "preco_total": 50.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/roma-a-historia-de-um-imperio-greg-woolf/up/MLBU5885454609#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=83ef68c2-c41f-414c-b7d1-591164566e31&overlay_label_capability=not_apply&wid=MLB5568618469&sid=search"
+            },
+            {
+              "titulo": "Roma - Woolf, Greg - Grupo Editorial Pensamento - Capa M Top",
+              "valor_sem_frete": 374.25,
+              "preco_total": 374.25,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-woolf-greg-grupo-editorial-pensamento-capa-m-top/up/MLBU5824384367#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=83ef68c2-c41f-414c-b7d1-591164566e31&overlay_label_capability=not_apply&wid=MLB7975623120&sid=search"
+            },
+            {
+              "titulo": "Roma - A Historia De Um Imperio - Woolf, Greg - Cultrix",
+              "valor_sem_frete": 374.25,
+              "preco_total": 374.25,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-a-historia-de-um-imperio-woolf-greg-cultrix/up/MLBU4949037982#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=83ef68c2-c41f-414c-b7d1-591164566e31&overlay_label_capability=not_apply&wid=MLB7509213510&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -134,16 +187,15 @@
       "prioridade": 3,
       "porcentagem_alvo": 0.15,
       "alvo_real": 29,
-      "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
+      "capa_url": "/book/00/0B0-5297-000/0B0-5297-000_detail1.jpg?ts=1777269130495",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
-        "menor_preco_geral": 24.85,
-        "plataforma_vencedora": "amazon",
-        "media": 33.51,
-        "mediana": 33.51,
+        "menor_preco_geral": 42.17,
+        "plataforma_vencedora": "estante_virtual",
+        "media": 42.17,
+        "mediana": 42.17,
         "mediana_por_plataforma": {
-          "amazon": 24.85,
           "estante_virtual": 42.17
         },
         "mediana_amazon_referencia": 24.85,
@@ -155,13 +207,13 @@
           "url": "https://www.amazon.com.br/dp/6556405825",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 24.85,
-          "titulo": "Alexandre e César: As vidas comparadas dos maiores guerreiros da Antiguidade",
-          "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
           "plataforma": "mercado_livre",
@@ -173,7 +225,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -204,19 +256,20 @@
       "prioridade": 2,
       "porcentagem_alvo": 0.15,
       "alvo_real": null,
-      "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
+      "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
-        "menor_preco_geral": 84.75,
-        "plataforma_vencedora": "estante_virtual",
-        "media": 90.88,
-        "mediana": 90.88,
+        "menor_preco_geral": 78.99,
+        "plataforma_vencedora": "amazon",
+        "media": 86.91,
+        "mediana": 84.75,
         "mediana_por_plataforma": {
+          "amazon": 78.99,
           "estante_virtual": 90.88
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-11-27T23:09:09-03:00"
+        "mediana_amazon_referencia_em": "2026-11-28T21:48:52-03:00"
       },
       "links": [
         {
@@ -224,13 +277,13 @@
           "url": "https://www.amazon.com.br/dp/8527302829",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 78.99,
+          "titulo": "Jesus",
+          "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 0,
+          "erro": null
         },
         {
           "plataforma": "mercado_livre",
@@ -242,7 +295,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -326,7 +379,7 @@
       "alvo_real": 90,
       "capa_url": "/book/00/06V-7741-000/06V-7741-000_detail1.jpg?ts=1712765208705",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": 76.0,
         "plataforma_vencedora": "estante_virtual",
@@ -349,7 +402,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -362,7 +415,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -395,7 +448,7 @@
       "alvo_real": null,
       "capa_url": "/book/00/0GH-2736-000/0GH-2736-000_detail1.jpg?ts=1776951601101",
       "comentario": "",
-      "contador_falhas": 31,
+      "contador_falhas": 32,
       "metricas_atuais": {
         "menor_preco_geral": 58.9,
         "plataforma_vencedora": "estante_virtual",
@@ -418,7 +471,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -431,7 +484,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -464,7 +517,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -485,7 +538,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -498,7 +551,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -513,14 +566,14 @@
       "alvo_real": null,
       "capa_url": "/book/00/08V-7398-000/08V-7398-000_detail1.jpg?ts=1722352623718",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
-        "menor_preco_geral": 98.5,
+        "menor_preco_geral": 75.0,
         "plataforma_vencedora": "estante_virtual",
-        "media": 98.5,
-        "mediana": 98.5,
+        "media": 75.0,
+        "mediana": 75.0,
         "mediana_por_plataforma": {
-          "estante_virtual": 98.5
+          "estante_virtual": 75.0
         },
         "mediana_amazon_referencia": 78.37,
         "mediana_amazon_referencia_em": "2026-11-27T23:09:09-03:00"
@@ -536,7 +589,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -549,7 +602,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -559,7 +612,7 @@
           "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 98.5,
+          "preco_atual": 75.0,
           "titulo": "O que é a filosofia antiga?",
           "capa_url": "/book/00/08V-7398-000/08V-7398-000_detail1.jpg?ts=1722352623718",
           "status": "sucesso",
@@ -567,7 +620,7 @@
           "erros_consecutivos": 0,
           "erro": null,
           "extras": {
-            "valor_sem_frete": 82.5,
+            "valor_sem_frete": 59.0,
             "frete_aplicado": 16.0,
             "frete_presumido": true
           }
@@ -582,7 +635,7 @@
       "alvo_real": null,
       "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": 71.5,
         "plataforma_vencedora": "estante_virtual",
@@ -605,7 +658,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -618,7 +671,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -702,19 +755,20 @@
       "prioridade": 2,
       "porcentagem_alvo": 0.15,
       "alvo_real": null,
-      "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
+      "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": 35.89,
         "plataforma_vencedora": "estante_virtual",
-        "media": 35.89,
-        "mediana": 35.89,
+        "media": 47.24,
+        "mediana": 47.24,
         "mediana_por_plataforma": {
+          "amazon": 58.59,
           "estante_virtual": 35.89
         },
         "mediana_amazon_referencia": 58.59,
-        "mediana_amazon_referencia_em": "2026-11-27T23:09:09-03:00"
+        "mediana_amazon_referencia_em": "2026-11-28T21:48:52-03:00"
       },
       "links": [
         {
@@ -722,13 +776,13 @@
           "url": "https://www.amazon.com.br/dp/8525058270",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 58.59,
+          "titulo": "Piratas no Brasil: As incríveis histórias dos ladrões dos mares que pilharam nosso litoral",
+          "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 0,
+          "erro": null
         },
         {
           "plataforma": "mercado_livre",
@@ -740,7 +794,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -766,7 +820,7 @@
           "top_n_resultados": [
             {
               "titulo": "Piratas no Brasil",
-              "autor": "Jean Marcel Carvalho França",
+              "autor": "Jean Marcel Carvalho França, Sheila Moura Hue",
               "valor_sem_frete": 19.89,
               "preco_total": 35.89,
               "frete_aplicado": 16.0,
@@ -824,19 +878,20 @@
       "prioridade": 9,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "/book/00/NVV-7604-000/NVV-7604-000_detail1.jpg?ts=1769117700502",
+      "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 58,
+      "contador_falhas": 59,
       "metricas_atuais": {
-        "menor_preco_geral": 70.9,
-        "plataforma_vencedora": "estante_virtual",
-        "media": 70.9,
-        "mediana": 70.9,
+        "menor_preco_geral": 44.82,
+        "plataforma_vencedora": "amazon",
+        "media": 57.86,
+        "mediana": 57.86,
         "mediana_por_plataforma": {
+          "amazon": 44.82,
           "estante_virtual": 70.9
         },
         "mediana_amazon_referencia": 44.82,
-        "mediana_amazon_referencia_em": "2026-11-27T23:09:09-03:00"
+        "mediana_amazon_referencia_em": "2026-11-28T21:48:52-03:00"
       },
       "links": [
         {
@@ -844,13 +899,13 @@
           "url": "https://www.amazon.com.br/dp/B0GH289VSL",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 44.82,
+          "titulo": "Os mitos maias: Um guia para os deuses, heróis e ancestrais",
+          "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 0,
+          "erro": null
         },
         {
           "plataforma": "mercado_livre",
@@ -862,7 +917,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 58,
+          "erros_consecutivos": 59,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -895,7 +950,7 @@
       "alvo_real": null,
       "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": 79.75,
         "plataforma_vencedora": "estante_virtual",
@@ -918,7 +973,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -931,7 +986,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -977,7 +1032,7 @@
       "alvo_real": null,
       "capa_url": "/book/00/07Y-5190-000/07Y-5190-000_detail1.jpg?ts=1712766391377",
       "comentario": "",
-      "contador_falhas": 66,
+      "contador_falhas": 67,
       "metricas_atuais": {
         "menor_preco_geral": 126.0,
         "plataforma_vencedora": "estante_virtual",
@@ -1000,7 +1055,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -1013,7 +1068,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 66,
+          "erros_consecutivos": 67,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
