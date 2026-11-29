@@ -686,6 +686,12 @@
         "preco": 78.99,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8527302829"
+      },
+      {
+        "timestamp": "2026-11-29T14:06:33-03:00",
+        "preco": 84.75,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
       }
     ],
     "por_plataforma": {
@@ -1260,6 +1266,12 @@
         "preco": 58.9,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/teogonia-0GH-2736-000-BK"
+      },
+      {
+        "timestamp": "2026-11-29T14:06:33-03:00",
+        "preco": 34.0,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705585"
       }
     ],
     "por_plataforma": {
@@ -1568,6 +1580,12 @@
         "preco": 75.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+      },
+      {
+        "timestamp": "2026-11-29T14:06:33-03:00",
+        "preco": 66.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
       }
     ],
     "por_plataforma": {
@@ -1657,6 +1675,11 @@
         {
           "timestamp": "2026-11-28T21:48:52-03:00",
           "preco": 75.0,
+          "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+        },
+        {
+          "timestamp": "2026-11-29T14:06:33-03:00",
+          "preco": 66.0,
           "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
         }
       ]
@@ -1748,6 +1771,11 @@
         {
           "timestamp": "2026-11-28T21:48:52-03:00",
           "preco": 75.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-11-29T14:06:33-03:00",
+          "preco": 66.0,
           "plataforma": "estante_virtual"
         }
       ]
