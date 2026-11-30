@@ -90,6 +90,12 @@
         "preco": 46.26,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8531613930"
+      },
+      {
+        "timestamp": "2026-11-30T18:37:09-03:00",
+        "preco": 51.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Roma%3A%20A%20Hist%C3%B3ria%20de%20um%20Imp%C3%A9rio&searchField=titulo-autor&sort=lowest-first"
       }
     ],
     "por_plataforma": {
@@ -1052,6 +1058,11 @@
           "timestamp": "2026-11-29T22:33:04-03:00",
           "preco": 137.47,
           "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-11-30T18:37:09-03:00",
+          "preco": 133.64,
+          "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
       "estante_virtual": [
@@ -1147,6 +1158,11 @@
         {
           "timestamp": "2026-11-29T22:33:04-03:00",
           "preco": 137.47,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-11-30T18:37:09-03:00",
+          "preco": 133.64,
           "plataforma": "amazon"
         }
       ],
@@ -1608,6 +1624,12 @@
         "preco": 66.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+      },
+      {
+        "timestamp": "2026-11-30T18:37:09-03:00",
+        "preco": 78.37,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8515017857"
       }
     ],
     "por_plataforma": {
@@ -1702,6 +1724,11 @@
         {
           "timestamp": "2026-11-29T14:06:33-03:00",
           "preco": 66.0,
+          "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
+        },
+        {
+          "timestamp": "2026-11-30T18:37:09-03:00",
+          "preco": 98.5,
           "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
         }
       ]
@@ -1798,6 +1825,11 @@
         {
           "timestamp": "2026-11-29T14:06:33-03:00",
           "preco": 66.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-11-30T18:37:09-03:00",
+          "preco": 98.5,
           "plataforma": "estante_virtual"
         }
       ]
