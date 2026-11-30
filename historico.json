@@ -342,6 +342,12 @@
         "preco": 42.17,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/alexandre-e-cesar-0B0-5297-000-BK"
+      },
+      {
+        "timestamp": "2026-11-29T22:33:04-03:00",
+        "preco": 24.85,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -692,6 +698,12 @@
         "preco": 84.75,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
+      },
+      {
+        "timestamp": "2026-11-29T22:33:04-03:00",
+        "preco": 78.99,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8527302829"
       }
     ],
     "por_plataforma": {
@@ -1035,6 +1047,11 @@
           "timestamp": "2026-11-25T23:23:48-03:00",
           "preco": 131.74,
           "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-11-29T22:33:04-03:00",
+          "preco": 137.47,
+          "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
       "estante_virtual": [
@@ -1125,6 +1142,11 @@
         {
           "timestamp": "2026-11-25T23:23:48-03:00",
           "preco": 131.74,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-11-29T22:33:04-03:00",
+          "preco": 137.47,
           "plataforma": "amazon"
         }
       ],
@@ -1896,6 +1918,12 @@
         "preco": 71.5,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Anticristo%3A%20Uma%20Biografia%20%E2%80%94%20Philip%20C.%20Almond&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-11-29T22:33:04-03:00",
+        "preco": 36.4,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0D4WQ179K"
       }
     ],
     "por_plataforma": {
@@ -2072,6 +2100,11 @@
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 58.59,
           "url": "https://www.amazon.com.br/dp/8525058270"
+        },
+        {
+          "timestamp": "2026-11-29T22:33:04-03:00",
+          "preco": 98.0,
+          "url": "https://www.amazon.com.br/dp/8525058270"
         }
       ],
       "estante_virtual": [
@@ -2167,6 +2200,11 @@
         {
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 58.59,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-11-29T22:33:04-03:00",
+          "preco": 98.0,
           "plataforma": "amazon"
         }
       ],
@@ -2444,6 +2482,12 @@
         "preco": 79.75,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Quinto%20Sol%3A%20Uma%20Nova%20Hist%C3%B3ria%20dos%20Astecas%20%E2%80%94%20Camilla%20Townsend&searchField=titulo-autor"
+      },
+      {
+        "timestamp": "2026-11-29T22:33:04-03:00",
+        "preco": 50.7,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8532674275"
       }
     ],
     "por_plataforma": {
@@ -2556,6 +2600,12 @@
         "preco": 126.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+      },
+      {
+        "timestamp": "2026-11-29T22:33:04-03:00",
+        "preco": 115.02,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
