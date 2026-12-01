@@ -109,6 +109,11 @@
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 46.26,
           "url": "https://www.amazon.com.br/dp/8531613930"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 66.82,
+          "url": "https://www.amazon.com.br/dp/8531613930"
         }
       ],
       "estante_virtual": [
@@ -151,6 +156,11 @@
         {
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 46.26,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 66.82,
           "plataforma": "amazon"
         }
       ],
@@ -354,6 +364,12 @@
         "preco": 24.85,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-01T08:05:03-03:00",
+        "preco": 26.17,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -421,6 +437,11 @@
         {
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 24.85,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 26.17,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -522,6 +543,11 @@
         {
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 24.85,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 26.17,
           "plataforma": "amazon"
         }
       ],
@@ -786,6 +812,13 @@
           "preco": 84.75,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 78.99,
+          "url": "https://lista.mercadolivre.com.br/o-jesus-hist%C3%B3rico-%E2%80%94-david-flusser"
+        }
       ]
     },
     "por_link": {
@@ -883,6 +916,13 @@
           "timestamp": "2026-11-26T23:23:41-03:00",
           "preco": 97.0,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/o-jesus-hist%C3%B3rico-%E2%80%94-david-flusser": [
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 78.99,
+          "plataforma": "mercado_livre"
         }
       ]
     }
@@ -1063,6 +1103,11 @@
           "timestamp": "2026-11-30T18:37:09-03:00",
           "preco": 133.64,
           "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 136.28,
+          "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
       "estante_virtual": [
@@ -1163,6 +1208,11 @@
         {
           "timestamp": "2026-11-30T18:37:09-03:00",
           "preco": 133.64,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 136.28,
           "plataforma": "amazon"
         }
       ],
@@ -1310,6 +1360,12 @@
         "preco": 34.0,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705585"
+      },
+      {
+        "timestamp": "2026-12-01T08:05:03-03:00",
+        "preco": 43.82,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705585"
       }
     ],
     "por_plataforma": {
@@ -1327,6 +1383,11 @@
         {
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 34.0,
+          "url": "https://www.amazon.com.br/dp/6589705585"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 43.82,
           "url": "https://www.amazon.com.br/dp/6589705585"
         }
       ],
@@ -1365,6 +1426,11 @@
         {
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 34.0,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 43.82,
           "plataforma": "amazon"
         }
       ],
@@ -1426,6 +1492,12 @@
         "preco": 30.85,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-01T08:05:03-03:00",
+        "preco": 43.53,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -1458,6 +1530,11 @@
         {
           "timestamp": "2026-11-03T13:26:17-03:00",
           "preco": 30.85,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 43.53,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ]
@@ -1492,6 +1569,11 @@
         {
           "timestamp": "2026-11-03T13:26:17-03:00",
           "preco": 30.85,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 43.53,
           "plataforma": "amazon"
         }
       ]
@@ -2358,6 +2440,12 @@
         "preco": 44.82,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+      },
+      {
+        "timestamp": "2026-12-01T08:05:03-03:00",
+        "preco": 53.48,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0GH289VSL"
       }
     ],
     "por_plataforma": {
@@ -2370,6 +2458,11 @@
         {
           "timestamp": "2026-11-13T21:29:21-03:00",
           "preco": 44.82,
+          "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 53.48,
           "url": "https://www.amazon.com.br/dp/B0GH289VSL"
         }
       ],
@@ -2398,6 +2491,11 @@
         {
           "timestamp": "2026-11-13T21:29:21-03:00",
           "preco": 44.82,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 53.48,
           "plataforma": "amazon"
         }
       ],
@@ -2638,6 +2736,12 @@
         "preco": 115.02,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2026-12-01T08:05:03-03:00",
+        "preco": 86.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
       }
     ],
     "por_plataforma": {
@@ -2650,6 +2754,11 @@
         {
           "timestamp": "2026-11-03T13:26:17-03:00",
           "preco": 115.02,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 131.34,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -2688,6 +2797,11 @@
           "timestamp": "2026-11-27T15:24:12-03:00",
           "preco": 126.0,
           "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 86.0,
+          "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
         }
       ]
     },
@@ -2701,6 +2815,11 @@
         {
           "timestamp": "2026-11-03T13:26:17-03:00",
           "preco": 115.02,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 131.34,
           "plataforma": "amazon"
         }
       ],
@@ -2738,6 +2857,11 @@
         {
           "timestamp": "2026-11-27T15:24:12-03:00",
           "preco": 126.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-01T08:05:03-03:00",
+          "preco": 86.0,
           "plataforma": "estante_virtual"
         }
       ]
