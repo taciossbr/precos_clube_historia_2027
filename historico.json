@@ -114,6 +114,11 @@
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 66.82,
           "url": "https://www.amazon.com.br/dp/8531613930"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 62.98,
+          "url": "https://www.amazon.com.br/dp/8531613930"
         }
       ],
       "estante_virtual": [
@@ -161,6 +166,11 @@
         {
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 66.82,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 62.98,
           "plataforma": "amazon"
         }
       ],
@@ -376,6 +386,12 @@
         "preco": 36.47,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-04T18:38:02-03:00",
+        "preco": 34.9,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -453,6 +469,11 @@
         {
           "timestamp": "2026-12-03T13:03:36-03:00",
           "preco": 36.47,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 34.9,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -564,6 +585,11 @@
         {
           "timestamp": "2026-12-03T13:03:36-03:00",
           "preco": 36.47,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 34.9,
           "plataforma": "amazon"
         }
       ],
@@ -2210,6 +2236,12 @@
         "preco": 36.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-12-04T18:38:02-03:00",
+        "preco": 26.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
       }
     ],
     "por_plataforma": {
@@ -2309,6 +2341,11 @@
         {
           "timestamp": "2026-11-01T19:41:25-03:00",
           "preco": 36.0,
+          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 26.0,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
         }
       ]
@@ -2410,6 +2447,11 @@
         {
           "timestamp": "2026-11-01T19:41:25-03:00",
           "preco": 36.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 26.0,
           "plataforma": "estante_virtual"
         }
       ]
@@ -2838,6 +2880,12 @@
         "preco": 86.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+      },
+      {
+        "timestamp": "2026-12-04T18:38:02-03:00",
+        "preco": 131.34,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
@@ -2897,6 +2945,11 @@
         {
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 86.0,
+          "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 145.0,
           "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
         }
       ]
@@ -2958,6 +3011,11 @@
         {
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 86.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-04T18:38:02-03:00",
+          "preco": 145.0,
           "plataforma": "estante_virtual"
         }
       ]
