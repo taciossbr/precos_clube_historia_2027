@@ -398,6 +398,12 @@
         "preco": 36.47,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-05T14:24:00-03:00",
+        "preco": 33.14,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -485,6 +491,11 @@
         {
           "timestamp": "2026-12-05T00:47:34-03:00",
           "preco": 36.47,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 33.14,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -606,6 +617,11 @@
         {
           "timestamp": "2026-12-05T00:47:34-03:00",
           "preco": 36.47,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 33.14,
           "plataforma": "amazon"
         }
       ],
@@ -1100,6 +1116,12 @@
         "preco": 76.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK"
+      },
+      {
+        "timestamp": "2026-12-05T14:24:00-03:00",
+        "preco": 137.49,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1178,6 +1200,11 @@
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 136.28,
           "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 137.49,
+          "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
       "estante_virtual": [
@@ -1204,6 +1231,11 @@
         {
           "timestamp": "2026-11-25T23:23:48-03:00",
           "preco": 76.0,
+          "url": "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 148.72,
           "url": "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK"
         }
       ]
@@ -1284,6 +1316,11 @@
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 136.28,
           "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 137.49,
+          "plataforma": "amazon"
         }
       ],
       "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK": [
@@ -1310,6 +1347,11 @@
         {
           "timestamp": "2026-11-25T23:23:48-03:00",
           "preco": 76.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-05T14:24:00-03:00",
+          "preco": 148.72,
           "plataforma": "estante_virtual"
         }
       ]
