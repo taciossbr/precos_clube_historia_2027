@@ -392,6 +392,12 @@
         "preco": 34.9,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-05T00:47:34-03:00",
+        "preco": 36.47,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -474,6 +480,11 @@
         {
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 34.9,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2026-12-05T00:47:34-03:00",
+          "preco": 36.47,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -590,6 +601,11 @@
         {
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 34.9,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-05T00:47:34-03:00",
+          "preco": 36.47,
           "plataforma": "amazon"
         }
       ],
@@ -2335,6 +2351,11 @@
           "timestamp": "2026-11-29T22:33:04-03:00",
           "preco": 98.0,
           "url": "https://www.amazon.com.br/dp/8525058270"
+        },
+        {
+          "timestamp": "2026-12-05T00:47:34-03:00",
+          "preco": 92.62,
+          "url": "https://www.amazon.com.br/dp/8525058270"
         }
       ],
       "estante_virtual": [
@@ -2440,6 +2461,11 @@
         {
           "timestamp": "2026-11-29T22:33:04-03:00",
           "preco": 98.0,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-05T00:47:34-03:00",
+          "preco": 92.62,
           "plataforma": "amazon"
         }
       ],
