@@ -1128,6 +1128,12 @@
         "preco": 140.28,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-08T17:54:35-03:00",
+        "preco": 137.53,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1215,6 +1221,11 @@
         {
           "timestamp": "2026-12-06T22:23:17-03:00",
           "preco": 140.28,
+          "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-08T17:54:35-03:00",
+          "preco": 137.53,
           "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
@@ -1341,6 +1352,11 @@
         {
           "timestamp": "2026-12-06T22:23:17-03:00",
           "preco": 140.28,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-08T17:54:35-03:00",
+          "preco": 137.53,
           "plataforma": "amazon"
         }
       ],
@@ -3100,6 +3116,12 @@
         "preco": 131.34,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2026-12-08T17:54:35-03:00",
+        "preco": 145.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
       }
     ],
     "por_plataforma": {
@@ -3117,6 +3139,11 @@
         {
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 131.34,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2026-12-08T17:54:35-03:00",
+          "preco": 145.18,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -3183,6 +3210,11 @@
         {
           "timestamp": "2026-12-01T08:05:03-03:00",
           "preco": 131.34,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-08T17:54:35-03:00",
+          "preco": 145.18,
           "plataforma": "amazon"
         }
       ],
