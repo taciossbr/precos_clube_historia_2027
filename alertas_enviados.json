@@ -11,12 +11,6 @@
         "preco": 51.0
       },
       {
-        "preco": 62.98
-      },
-      {
-        "preco": 51.0
-      },
-      {
         "preco": 51.0
       },
       {
@@ -255,6 +249,12 @@
       },
       {
         "preco": 66.82
+      },
+      {
+        "preco": 51.0
+      },
+      {
+        "preco": 62.98
       },
       {
         "preco": 51.0
@@ -308,12 +308,6 @@
   },
   "alexandre-e-cesar-plutarco": {
     "coletas_validas": [
-      {
-        "preco": 47.3
-      },
-      {
-        "preco": 47.3
-      },
       {
         "preco": 47.3
       },
@@ -607,6 +601,12 @@
       },
       {
         "preco": 42.0
+      },
+      {
+        "preco": 33.14
+      },
+      {
+        "preco": 42.0
       }
     ],
     "abaixo_mediana": "abaixo_mediana:32.22",
@@ -618,15 +618,6 @@
         "preco": 84.75
       },
       {
-        "preco": 88.0
-      },
-      {
-        "preco": 78.99
-      },
-      {
-        "preco": 84.75
-      },
-      {
         "preco": 97.0
       },
       {
@@ -835,6 +826,15 @@
       },
       {
         "preco": 97.0
+      },
+      {
+        "preco": 84.75
+      },
+      {
+        "preco": 97.0
+      },
+      {
+        "preco": 78.99
       },
       {
         "preco": 84.75
@@ -919,12 +919,6 @@
   },
   "pompeia-mary-beard": {
     "coletas_validas": [
-      {
-        "preco": 126.94
-      },
-      {
-        "preco": 84.74
-      },
       {
         "preco": 126.94
       },
@@ -1218,6 +1212,12 @@
       },
       {
         "preco": 148.72
+      },
+      {
+        "preco": 140.28
+      },
+      {
+        "preco": 151.9
       }
     ],
     "alvo_real": "alvo_real:76.00",
@@ -1226,12 +1226,6 @@
   },
   "teogonia-hesiodo": {
     "coletas_validas": [
-      {
-        "preco": 57.98
-      },
-      {
-        "preco": 48.86
-      },
       {
         "preco": 58.9
       },
@@ -1525,6 +1519,12 @@
       },
       {
         "preco": 59.9
+      },
+      {
+        "preco": 34.01
+      },
+      {
+        "preco": 59.9
       }
     ]
   },
@@ -1739,18 +1739,15 @@
       },
       {
         "preco": 29.31
+      },
+      {
+        "preco": 29.31
       }
     ],
     "novo_menor": "novo_menor:29.31"
   },
   "o-que-e-a-filosofia-antiga-hadot": {
     "coletas_validas": [
-      {
-        "preco": 98.5
-      },
-      {
-        "preco": 76.28
-      },
       {
         "preco": 98.5
       },
@@ -2044,6 +2041,12 @@
       },
       {
         "preco": 98.5
+      },
+      {
+        "preco": 76.17
+      },
+      {
+        "preco": 98.5
       }
     ],
     "abaixo_mediana": "abaixo_mediana:75.00",
@@ -2100,12 +2103,6 @@
         "preco": 66.0
       },
       {
-        "preco": 72.8
-      },
-      {
-        "preco": 66.0
-      },
-      {
         "preco": 66.0
       },
       {
@@ -2299,6 +2296,12 @@
       },
       {
         "preco": 71.5
+      },
+      {
+        "preco": 71.5
+      },
+      {
+        "preco": 36.4
       },
       {
         "preco": 71.5
@@ -2356,12 +2359,6 @@
   },
   "piratas-no-brasil-carvalho": {
     "coletas_validas": [
-      {
-        "preco": 36.0
-      },
-      {
-        "preco": 93.1
-      },
       {
         "preco": 36.0
       },
@@ -2655,6 +2652,12 @@
       },
       {
         "preco": 26.0
+      },
+      {
+        "preco": 58.57
+      },
+      {
+        "preco": 26.0
       }
     ],
     "abaixo_mediana": "abaixo_mediana:26.00",
@@ -2662,12 +2665,6 @@
   },
   "os-mitos-maias-vozes": {
     "coletas_validas": [
-      {
-        "preco": 70.9
-      },
-      {
-        "preco": 53.48
-      },
       {
         "preco": 70.9
       },
@@ -2961,17 +2958,17 @@
       },
       {
         "preco": 70.9
+      },
+      {
+        "preco": 30.96
+      },
+      {
+        "preco": 70.9
       }
     ]
   },
   "o-quinto-sol-camilla-townsend": {
     "coletas_validas": [
-      {
-        "preco": 60.61
-      },
-      {
-        "preco": 79.75
-      },
       {
         "preco": 60.61
       },
@@ -3265,6 +3262,12 @@
       },
       {
         "preco": 48.06
+      },
+      {
+        "preco": 48.06
+      },
+      {
+        "preco": 79.75
       }
     ],
     "novo_menor": "novo_menor:48.06"
@@ -3278,12 +3281,6 @@
         "preco": 146.0
       },
       {
-        "preco": 115.02
-      },
-      {
-        "preco": 146.0
-      },
-      {
         "preco": 146.0
       },
       {
@@ -3528,6 +3525,12 @@
       },
       {
         "preco": 86.0
+      },
+      {
+        "preco": 131.34
+      },
+      {
+        "preco": 145.0
       },
       {
         "preco": 131.34
