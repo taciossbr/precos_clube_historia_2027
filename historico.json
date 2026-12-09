@@ -404,6 +404,12 @@
         "preco": 33.14,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-09T20:37:55-03:00",
+        "preco": 26.17,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -496,6 +502,11 @@
         {
           "timestamp": "2026-12-05T14:24:00-03:00",
           "preco": 33.14,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 26.17,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -622,6 +633,11 @@
         {
           "timestamp": "2026-12-05T14:24:00-03:00",
           "preco": 33.14,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 26.17,
           "plataforma": "amazon"
         }
       ],
@@ -822,6 +838,12 @@
         "preco": 78.99,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8527302829"
+      },
+      {
+        "timestamp": "2026-12-09T20:37:55-03:00",
+        "preco": 61.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
       }
     ],
     "por_plataforma": {
@@ -897,6 +919,11 @@
           "timestamp": "2026-11-26T23:23:41-03:00",
           "preco": 84.75,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 61.0,
+          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
         }
       ],
       "mercado_livre": [
@@ -969,6 +996,11 @@
         {
           "timestamp": "2026-11-26T23:23:41-03:00",
           "preco": 84.75,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 61.0,
           "plataforma": "estante_virtual"
         }
       ],
@@ -1134,6 +1166,12 @@
         "preco": 137.53,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-09T20:37:55-03:00",
+        "preco": 140.36,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1226,6 +1264,11 @@
         {
           "timestamp": "2026-12-08T17:54:35-03:00",
           "preco": 137.53,
+          "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 140.36,
           "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
@@ -1357,6 +1400,11 @@
         {
           "timestamp": "2026-12-08T17:54:35-03:00",
           "preco": 137.53,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-09T20:37:55-03:00",
+          "preco": 140.36,
           "plataforma": "amazon"
         }
       ],
