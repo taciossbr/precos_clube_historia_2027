@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-08T17:54:35-03:00",
+  "ultima_atualizacao": "2026-12-09T03:55:38-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 15,
+      "contador_falhas": 16,
       "metricas_atuais": {
         "menor_preco_geral": 51.0,
         "plataforma_vencedora": "estante_virtual",
@@ -25,7 +25,7 @@
           "estante_virtual": 51.0
         },
         "mediana_amazon_referencia": 62.98,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -51,7 +51,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 15,
+          "erros_consecutivos": 16,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -137,7 +137,7 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 33.14,
         "plataforma_vencedora": "amazon",
@@ -148,7 +148,7 @@
           "estante_virtual": 42.0
         },
         "mediana_amazon_referencia": 33.14,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -174,7 +174,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -207,7 +207,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 11,
+      "contador_falhas": 12,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
@@ -218,7 +218,7 @@
           "estante_virtual": 90.88
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -244,7 +244,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 11,
+          "erros_consecutivos": 12,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -328,7 +328,7 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 137.53,
         "plataforma_vencedora": "amazon",
@@ -339,7 +339,7 @@
           "estante_virtual": 151.9
         },
         "mediana_amazon_referencia": 137.53,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -365,7 +365,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -398,7 +398,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61nsRKGQN4L._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 47,
+      "contador_falhas": 48,
       "metricas_atuais": {
         "menor_preco_geral": 34.01,
         "plataforma_vencedora": "amazon",
@@ -409,7 +409,7 @@
           "estante_virtual": 59.9
         },
         "mediana_amazon_referencia": 34.01,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -435,7 +435,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 47,
+          "erros_consecutivos": 48,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -468,7 +468,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61eiqe-LPUL._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 4,
+      "contador_falhas": 5,
       "metricas_atuais": {
         "menor_preco_geral": 29.31,
         "plataforma_vencedora": "amazon",
@@ -478,7 +478,7 @@
           "amazon": 29.31
         },
         "mediana_amazon_referencia": 29.31,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -504,7 +504,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 4,
+          "erros_consecutivos": 5,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -519,7 +519,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 76.17,
         "plataforma_vencedora": "amazon",
@@ -530,7 +530,7 @@
           "estante_virtual": 98.5
         },
         "mediana_amazon_referencia": 76.17,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -556,7 +556,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -589,7 +589,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -600,7 +600,7 @@
           "estante_virtual": 71.5
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -626,7 +626,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -712,7 +712,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 26.0,
         "plataforma_vencedora": "estante_virtual",
@@ -723,7 +723,7 @@
           "estante_virtual": 26.0
         },
         "mediana_amazon_referencia": 58.57,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -749,7 +749,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -835,7 +835,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 74,
+      "contador_falhas": 75,
       "metricas_atuais": {
         "menor_preco_geral": 30.96,
         "plataforma_vencedora": "amazon",
@@ -846,7 +846,7 @@
           "estante_virtual": 70.9
         },
         "mediana_amazon_referencia": 30.96,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -872,7 +872,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 74,
+          "erros_consecutivos": 75,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -905,7 +905,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 48.06,
         "plataforma_vencedora": "amazon",
@@ -915,7 +915,7 @@
           "amazon": 48.06
         },
         "mediana_amazon_referencia": 48.06,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -941,7 +941,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -956,7 +956,7 @@
           "capa_url": "https://static.estantevirtual.com.br/bnn/l_estantevirtual/2024-10-08/9793_estante-virtual-share.png",
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Nenhum resultado de pesquisa compatível com o livro (similaridade mínima 0.30)",
           "top_n": 5,
           "top_n_resultados": []
@@ -971,7 +971,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 82,
+      "contador_falhas": 83,
       "metricas_atuais": {
         "menor_preco_geral": 145.0,
         "plataforma_vencedora": "estante_virtual",
@@ -982,7 +982,7 @@
           "estante_virtual": 145.0
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-08T17:54:35-03:00"
+        "mediana_amazon_referencia_em": "2026-12-09T03:55:38-03:00"
       },
       "links": [
         {
@@ -1008,7 +1008,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 82,
+          "erros_consecutivos": 83,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
