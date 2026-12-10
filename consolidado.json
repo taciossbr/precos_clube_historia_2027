@@ -1,9 +1,9 @@
 {
-  "ultima_atualizacao": "2026-12-09T20:37:55-03:00",
+  "ultima_atualizacao": "2026-12-10T11:40:53-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
-    "produtos_com_falha": 12
+    "produtos_com_falha": 11
   },
   "produtos": [
     {
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 17,
+      "contador_falhas": 18,
       "metricas_atuais": {
         "menor_preco_geral": 51.0,
         "plataforma_vencedora": "estante_virtual",
@@ -25,7 +25,7 @@
           "estante_virtual": 51.0
         },
         "mediana_amazon_referencia": 62.98,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -51,7 +51,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 17,
+          "erros_consecutivos": 18,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -137,7 +137,7 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 26.17,
         "plataforma_vencedora": "amazon",
@@ -148,7 +148,7 @@
           "estante_virtual": 42.0
         },
         "mediana_amazon_referencia": 26.17,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -174,8 +174,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 85,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: Mercado Livre retornou uma tela de verificação JavaScript; a página de resultados não foi carregada.",
           "top_n": 5,
           "top_n_resultados": []
         },
@@ -207,7 +207,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 13,
+      "contador_falhas": 14,
       "metricas_atuais": {
         "menor_preco_geral": 61.0,
         "plataforma_vencedora": "estante_virtual",
@@ -218,7 +218,7 @@
           "estante_virtual": 79.0
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -244,7 +244,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 13,
+          "erros_consecutivos": 14,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -328,18 +328,18 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
-        "menor_preco_geral": 140.36,
+        "menor_preco_geral": 137.6,
         "plataforma_vencedora": "amazon",
-        "media": 146.13,
-        "mediana": 146.13,
+        "media": 144.75,
+        "mediana": 144.75,
         "mediana_por_plataforma": {
-          "amazon": 140.36,
+          "amazon": 137.6,
           "estante_virtual": 151.9
         },
-        "mediana_amazon_referencia": 140.36,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia": 137.6,
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -347,7 +347,7 @@
           "url": "https://www.amazon.com.br/dp/8501092215",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 140.36,
+          "preco_atual": 137.6,
           "titulo": "Pompeia: A vida de uma cidade romana",
           "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
           "status": "sucesso",
@@ -365,8 +365,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 85,
+          "erro": "Tentativa desktop: Mercado Livre retornou uma tela de verificação JavaScript; a página de resultados não foi carregada. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
         },
@@ -398,7 +398,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61nsRKGQN4L._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 49,
+      "contador_falhas": 50,
       "metricas_atuais": {
         "menor_preco_geral": 34.01,
         "plataforma_vencedora": "amazon",
@@ -409,7 +409,7 @@
           "estante_virtual": 59.9
         },
         "mediana_amazon_referencia": 34.01,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -435,7 +435,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 49,
+          "erros_consecutivos": 50,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -468,17 +468,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61eiqe-LPUL._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 6,
+      "contador_falhas": 7,
       "metricas_atuais": {
-        "menor_preco_geral": 29.31,
+        "menor_preco_geral": 46.2,
         "plataforma_vencedora": "amazon",
-        "media": 29.31,
-        "mediana": 29.31,
+        "media": 46.2,
+        "mediana": 46.2,
         "mediana_por_plataforma": {
-          "amazon": 29.31
+          "amazon": 46.2
         },
-        "mediana_amazon_referencia": 29.31,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia": 46.2,
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -486,7 +486,7 @@
           "url": "https://www.amazon.com.br/dp/6589705577",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 29.31,
+          "preco_atual": 46.2,
           "titulo": "Trabalhos e dias",
           "capa_url": "https://m.media-amazon.com/images/I/61eiqe-LPUL._SL1213_.jpg",
           "status": "sucesso",
@@ -504,7 +504,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -519,7 +519,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 76.17,
         "plataforma_vencedora": "amazon",
@@ -530,7 +530,7 @@
           "estante_virtual": 98.5
         },
         "mediana_amazon_referencia": 76.17,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -556,8 +556,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 85,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: Mercado Livre retornou uma tela de verificação JavaScript; a página de resultados não foi carregada.",
           "top_n": 7,
           "top_n_resultados": []
         },
@@ -589,7 +589,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -600,7 +600,7 @@
           "estante_virtual": 71.5
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -626,8 +626,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 85,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: Mercado Livre retornou uma tela de verificação JavaScript; a página de resultados não foi carregada.",
           "top_n": 5,
           "top_n_resultados": []
         },
@@ -712,7 +712,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 26.0,
         "plataforma_vencedora": "estante_virtual",
@@ -723,7 +723,7 @@
           "estante_virtual": 26.0
         },
         "mediana_amazon_referencia": 58.57,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -749,7 +749,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
+          "erros_consecutivos": 85,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -835,18 +835,19 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 76,
+      "contador_falhas": 0,
       "metricas_atuais": {
         "menor_preco_geral": 30.96,
         "plataforma_vencedora": "amazon",
-        "media": 50.93,
-        "mediana": 50.93,
+        "media": 53.95,
+        "mediana": 59.99,
         "mediana_por_plataforma": {
           "amazon": 30.96,
+          "mercado_livre": 59.99,
           "estante_virtual": 70.9
         },
         "mediana_amazon_referencia": 30.96,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -867,15 +868,66 @@
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 59.99,
+          "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 76,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 59.99,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 59.99,
+              "preco_total": 59.99,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/os-mitos-maias-matsumoto-mallory-editora-vozes-capa-dura/p/MLB66802032#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=9243f5c5-3f15-4787-a329-e21391d9dcd3&overlay_label_capability=not_apply&wid=MLB4634439367&sid=search"
+            },
+            {
+              "titulo": "Mitos Maias (os)   Um Guia Para Os Deuses, Herois E Ancentrais",
+              "valor_sem_frete": 69.2,
+              "preco_total": 69.2,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/mitos-maias-os-um-guia-para-os-deuses-herois-e-ancentrais/up/MLBU3824545228#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=9243f5c5-3f15-4787-a329-e21391d9dcd3&overlay_label_capability=not_apply&wid=MLB4502063085&sid=search"
+            },
+            {
+              "titulo": "Mitos Maias (os)   Um Guia Para Os Deuses, Herois E Ancentrais",
+              "valor_sem_frete": 64.8,
+              "preco_total": 64.8,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/mitos-maias-os-um-guia-para-os-deuses-herois-e-ancentrais/up/MLBU4583528947#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=9243f5c5-3f15-4787-a329-e21391d9dcd3&overlay_label_capability=not_apply&wid=MLB7338278054&sid=search"
+            },
+            {
+              "titulo": "Os mitos chineses - Liu, Tao Tao - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-chineses-liu-tao-tao-editora-vozes-capa-dura/p/MLB38678835#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9243f5c5-3f15-4787-a329-e21391d9dcd3&overlay_label_capability=not_apply&wid=MLB5282806578&sid=search"
+            },
+            {
+              "titulo": "Os mitos gregos e romanos - Matyszak, Philip - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-gregos-e-romanos-matyszak-philip-editora-vozes-capa-dura/p/MLB30292255#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=9243f5c5-3f15-4787-a329-e21391d9dcd3&overlay_label_capability=not_apply&wid=MLB5109933744&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -905,7 +957,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 48.06,
         "plataforma_vencedora": "amazon",
@@ -916,7 +968,7 @@
           "estante_virtual": 79.75
         },
         "mediana_amazon_referencia": 48.06,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -942,7 +994,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
+          "erros_consecutivos": 85,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -988,7 +1040,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 84,
+      "contador_falhas": 85,
       "metricas_atuais": {
         "menor_preco_geral": 145.0,
         "plataforma_vencedora": "estante_virtual",
@@ -999,7 +1051,7 @@
           "estante_virtual": 145.0
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-09T20:37:55-03:00"
+        "mediana_amazon_referencia_em": "2026-12-10T11:40:53-03:00"
       },
       "links": [
         {
@@ -1025,7 +1077,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 84,
+          "erros_consecutivos": 85,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []

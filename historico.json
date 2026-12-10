@@ -1172,6 +1172,12 @@
         "preco": 140.36,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-10T11:40:53-03:00",
+        "preco": 137.6,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1269,6 +1275,11 @@
         {
           "timestamp": "2026-12-09T20:37:55-03:00",
           "preco": 140.36,
+          "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 137.6,
           "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
@@ -1405,6 +1416,11 @@
         {
           "timestamp": "2026-12-09T20:37:55-03:00",
           "preco": 140.36,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 137.6,
           "plataforma": "amazon"
         }
       ],
@@ -1744,6 +1760,12 @@
         "preco": 29.31,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-10T11:40:53-03:00",
+        "preco": 46.2,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -1786,6 +1808,11 @@
         {
           "timestamp": "2026-12-07T19:04:47-03:00",
           "preco": 29.31,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 46.2,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -1837,6 +1864,11 @@
         {
           "timestamp": "2026-12-07T19:04:47-03:00",
           "preco": 29.31,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 46.2,
           "plataforma": "amazon"
         }
       ],
@@ -2873,6 +2905,11 @@
           "timestamp": "2026-11-03T21:07:36-03:00",
           "preco": 64.8,
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 59.99,
+          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
         }
       ]
     },
@@ -2910,6 +2947,11 @@
         {
           "timestamp": "2026-11-03T21:07:36-03:00",
           "preco": 64.8,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-10T11:40:53-03:00",
+          "preco": 59.99,
           "plataforma": "mercado_livre"
         }
       ]
