@@ -844,6 +844,12 @@
         "preco": 61.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
+      },
+      {
+        "timestamp": "2026-12-11T06:53:54-03:00",
+        "preco": 65.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
       }
     ],
     "por_plataforma": {
@@ -924,6 +930,11 @@
           "timestamp": "2026-12-09T20:37:55-03:00",
           "preco": 61.0,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 65.0,
+          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
         }
       ],
       "mercado_livre": [
@@ -1001,6 +1012,11 @@
         {
           "timestamp": "2026-12-09T20:37:55-03:00",
           "preco": 61.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 65.0,
           "plataforma": "estante_virtual"
         }
       ],
@@ -1178,6 +1194,12 @@
         "preco": 137.6,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-11T06:53:54-03:00",
+        "preco": 136.69,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1280,6 +1302,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 137.6,
+          "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 136.69,
           "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
@@ -1421,6 +1448,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 137.6,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 136.69,
           "plataforma": "amazon"
         }
       ],
@@ -1647,6 +1679,11 @@
           "timestamp": "2026-12-02T08:59:29-03:00",
           "preco": 59.9,
           "url": "https://www.estantevirtual.com.br/livro/teogonia-0GH-2736-000-BK"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 57.98,
+          "url": "https://www.estantevirtual.com.br/livro/teogonia-0GH-2736-000-BK"
         }
       ],
       "mercado_livre": [
@@ -1699,6 +1736,11 @@
         {
           "timestamp": "2026-12-02T08:59:29-03:00",
           "preco": 59.9,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 57.98,
           "plataforma": "estante_virtual"
         }
       ],
@@ -1766,6 +1808,12 @@
         "preco": 46.2,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-11T06:53:54-03:00",
+        "preco": 46.91,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -1813,6 +1861,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 46.2,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 46.91,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -1869,6 +1922,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 46.2,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-11T06:53:54-03:00",
+          "preco": 46.91,
           "plataforma": "amazon"
         }
       ],
