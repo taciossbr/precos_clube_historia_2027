@@ -856,6 +856,12 @@
         "preco": 78.99,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8527302829"
+      },
+      {
+        "timestamp": "2026-12-12T21:21:06-03:00",
+        "preco": 65.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
       }
     ],
     "por_plataforma": {
@@ -946,6 +952,11 @@
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 97.0,
           "url": "https://www.estantevirtual.com.br/livro/jesus-04G-7460-000-BK"
+        },
+        {
+          "timestamp": "2026-12-12T21:21:06-03:00",
+          "preco": 65.0,
+          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Jesus%20Hist%C3%B3rico%20%E2%80%94%20David%20Flusser&searchField=titulo-autor&sort=relevance"
         }
       ],
       "mercado_livre": [
@@ -1857,6 +1868,12 @@
         "preco": 43.9,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-12T21:21:06-03:00",
+        "preco": 47.42,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -1914,6 +1931,11 @@
         {
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 43.9,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-12T21:21:06-03:00",
+          "preco": 47.42,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -1980,6 +2002,11 @@
         {
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 43.9,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-12T21:21:06-03:00",
+          "preco": 47.42,
           "plataforma": "amazon"
         }
       ],
@@ -2727,6 +2754,13 @@
           "preco": 26.0,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-12T21:21:06-03:00",
+          "preco": 30.0,
+          "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho"
+        }
       ]
     },
     "por_link": {
@@ -2842,6 +2876,13 @@
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 26.0,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho": [
+        {
+          "timestamp": "2026-12-12T21:21:06-03:00",
+          "preco": 30.0,
+          "plataforma": "mercado_livre"
         }
       ]
     }

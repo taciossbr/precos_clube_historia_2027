@@ -2,12 +2,6 @@
   "roma-greg-woolf": {
     "coletas_validas": [
       {
-        "preco": 62.98
-      },
-      {
-        "preco": 54.0
-      },
-      {
         "preco": 54.0
       },
       {
@@ -213,6 +207,12 @@
       },
       {
         "preco": 66.82
+      },
+      {
+        "preco": 51.0
+      },
+      {
+        "preco": 62.98
       },
       {
         "preco": 51.0
@@ -309,12 +309,6 @@
   "alexandre-e-cesar-plutarco": {
     "coletas_validas": [
       {
-        "preco": 44.1
-      },
-      {
-        "preco": 44.1
-      },
-      {
         "preco": 34.9
       },
       {
@@ -580,6 +574,12 @@
       },
       {
         "preco": 33.14
+      },
+      {
+        "preco": 42.0
+      },
+      {
+        "preco": 26.17
       },
       {
         "preco": 42.0
@@ -614,15 +614,6 @@
   },
   "o-jesus-historico-david-flusser": {
     "coletas_validas": [
-      {
-        "preco": 78.99
-      },
-      {
-        "preco": 84.75
-      },
-      {
-        "preco": 97.0
-      },
       {
         "preco": 84.75
       },
@@ -913,18 +904,21 @@
       },
       {
         "preco": 97.0
+      },
+      {
+        "preco": 78.99
+      },
+      {
+        "preco": 65.0
+      },
+      {
+        "preco": 97.0
       }
     ],
     "abaixo_mediana": "abaixo_mediana:65.00"
   },
   "pompeia-mary-beard": {
     "coletas_validas": [
-      {
-        "preco": 129.86
-      },
-      {
-        "preco": 148.72
-      },
       {
         "preco": 148.72
       },
@@ -1218,6 +1212,12 @@
       },
       {
         "preco": 74.0
+      },
+      {
+        "preco": 139.69
+      },
+      {
+        "preco": 74.0
       }
     ],
     "alvo_real": "alvo_real:74.00",
@@ -1226,12 +1226,6 @@
   },
   "teogonia-hesiodo": {
     "coletas_validas": [
-      {
-        "preco": 48.86
-      },
-      {
-        "preco": 58.9
-      },
       {
         "preco": 48.86
       },
@@ -1525,6 +1519,12 @@
       },
       {
         "preco": 57.98
+      },
+      {
+        "preco": 34.01
+      },
+      {
+        "preco": 57.98
       }
     ]
   },
@@ -1763,18 +1763,15 @@
       },
       {
         "preco": 43.9
+      },
+      {
+        "preco": 47.42
       }
     ],
     "novo_menor": "novo_menor:29.31"
   },
   "o-que-e-a-filosofia-antiga-hadot": {
     "coletas_validas": [
-      {
-        "preco": 98.5
-      },
-      {
-        "preco": 98.5
-      },
       {
         "preco": 76.28
       },
@@ -2068,6 +2065,12 @@
       },
       {
         "preco": 98.5
+      },
+      {
+        "preco": 76.17
+      },
+      {
+        "preco": 98.5
       }
     ],
     "abaixo_mediana": "abaixo_mediana:75.00",
@@ -2082,12 +2085,6 @@
         "preco": 66.0
       },
       {
-        "preco": 72.8
-      },
-      {
-        "preco": 66.0
-      },
-      {
         "preco": 66.0
       },
       {
@@ -2281,6 +2278,12 @@
       },
       {
         "preco": 71.5
+      },
+      {
+        "preco": 71.5
+      },
+      {
+        "preco": 36.4
       },
       {
         "preco": 71.5
@@ -2380,15 +2383,6 @@
   },
   "piratas-no-brasil-carvalho": {
     "coletas_validas": [
-      {
-        "preco": 47.5
-      },
-      {
-        "preco": 36.0
-      },
-      {
-        "preco": 47.5
-      },
       {
         "preco": 36.0
       },
@@ -2679,6 +2673,15 @@
       },
       {
         "preco": 26.0
+      },
+      {
+        "preco": 58.57
+      },
+      {
+        "preco": 30.0
+      },
+      {
+        "preco": 26.0
       }
     ],
     "abaixo_mediana": "abaixo_mediana:26.00",
@@ -2686,12 +2689,6 @@
   },
   "os-mitos-maias-vozes": {
     "coletas_validas": [
-      {
-        "preco": 70.9
-      },
-      {
-        "preco": 44.82
-      },
       {
         "preco": 70.9
       },
@@ -2985,6 +2982,12 @@
       },
       {
         "preco": 70.9
+      },
+      {
+        "preco": 30.96
+      },
+      {
+        "preco": 70.9
       }
     ]
   },
@@ -3000,12 +3003,6 @@
         "preco": 79.75
       },
       {
-        "preco": 50.7
-      },
-      {
-        "preco": 79.75
-      },
-      {
         "preco": 79.75
       },
       {
@@ -3265,6 +3262,12 @@
       },
       {
         "preco": 48.06
+      },
+      {
+        "preco": 48.06
+      },
+      {
+        "preco": 79.75
       },
       {
         "preco": 48.06
@@ -3296,12 +3299,6 @@
   "o-coracao-do-mundo-peter-frankopan": {
     "coletas_validas": [
       {
-        "preco": 140.72
-      },
-      {
-        "preco": 140.72
-      },
-      {
         "preco": 115.02
       },
       {
@@ -3555,6 +3552,12 @@
       },
       {
         "preco": 131.34
+      },
+      {
+        "preco": 145.0
+      },
+      {
+        "preco": 145.18
       },
       {
         "preco": 145.0
