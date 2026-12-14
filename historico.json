@@ -3450,6 +3450,11 @@
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 145.0,
           "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+        },
+        {
+          "timestamp": "2026-12-14T05:45:23-03:00",
+          "preco": 146.0,
+          "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
         }
       ]
     },
@@ -3520,6 +3525,11 @@
         {
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 145.0,
+          "plataforma": "estante_virtual"
+        },
+        {
+          "timestamp": "2026-12-14T05:45:23-03:00",
+          "preco": 146.0,
           "plataforma": "estante_virtual"
         }
       ]
