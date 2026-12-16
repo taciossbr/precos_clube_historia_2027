@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-16T03:45:16-03:00",
+  "ultima_atualizacao": "2026-12-16T16:06:28-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 25,
+      "contador_falhas": 26,
       "metricas_atuais": {
         "menor_preco_geral": 62.98,
         "plataforma_vencedora": "amazon",
@@ -24,7 +24,7 @@
           "amazon": 62.98
         },
         "mediana_amazon_referencia": 62.98,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 25,
+          "erros_consecutivos": 26,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,17 +80,18 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
         "menor_preco_geral": 26.16,
         "plataforma_vencedora": "amazon",
-        "media": 26.16,
-        "mediana": 26.16,
+        "media": 34.08,
+        "mediana": 34.08,
         "mediana_por_plataforma": {
-          "amazon": 26.16
+          "amazon": 26.16,
+          "estante_virtual": 42.0
         },
         "mediana_amazon_referencia": 26.16,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -116,7 +117,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -126,13 +127,18 @@
           "url": "https://www.estantevirtual.com.br/livro/alexandre-e-cesar-0B0-5297-000-BK",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 42.0,
+          "titulo": "Alexandre e César",
+          "capa_url": "/book/00/0B0-5297-000/0B0-5297-000_detail1.jpg?ts=1777269130495",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 26.0,
+            "frete_aplicado": 16.0,
+            "frete_presumido": true
+          }
         }
       ]
     },
@@ -144,7 +150,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 21,
+      "contador_falhas": 22,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
@@ -154,7 +160,7 @@
           "amazon": 78.99
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -180,7 +186,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +201,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +216,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,7 +229,7 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
         "menor_preco_geral": 139.7,
         "plataforma_vencedora": "amazon",
@@ -233,7 +239,7 @@
           "amazon": 139.7
         },
         "mediana_amazon_referencia": 139.7,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -259,7 +265,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -274,7 +280,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,7 +293,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61nsRKGQN4L._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 57,
+      "contador_falhas": 58,
       "metricas_atuais": {
         "menor_preco_geral": 43.82,
         "plataforma_vencedora": "amazon",
@@ -297,7 +303,7 @@
           "amazon": 43.82
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -323,7 +329,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 57,
+          "erros_consecutivos": 58,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +344,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,7 +357,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61eiqe-LPUL._SL1213_.jpg",
       "comentario": "",
-      "contador_falhas": 5,
+      "contador_falhas": 6,
       "metricas_atuais": {
         "menor_preco_geral": 46.91,
         "plataforma_vencedora": "amazon",
@@ -361,7 +367,7 @@
           "amazon": 46.91
         },
         "mediana_amazon_referencia": 46.91,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -387,7 +393,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
+          "erros_consecutivos": 6,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -402,7 +408,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
         "menor_preco_geral": 78.37,
         "plataforma_vencedora": "amazon",
@@ -412,7 +418,7 @@
           "amazon": 78.37
         },
         "mediana_amazon_referencia": 78.37,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -438,7 +444,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -453,7 +459,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -466,7 +472,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -476,7 +482,7 @@
           "amazon": 36.4
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -502,7 +508,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -517,7 +523,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -532,17 +538,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 4,
+      "contador_falhas": 5,
       "metricas_atuais": {
-        "menor_preco_geral": 58.57,
+        "menor_preco_geral": 89.82,
         "plataforma_vencedora": "amazon",
-        "media": 58.57,
-        "mediana": 58.57,
+        "media": 89.82,
+        "mediana": 89.82,
         "mediana_por_plataforma": {
-          "amazon": 58.57
+          "amazon": 89.82
         },
-        "mediana_amazon_referencia": 58.57,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia": 89.82,
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -550,7 +556,7 @@
           "url": "https://www.amazon.com.br/dp/8525058270",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 58.57,
+          "preco_atual": 89.82,
           "titulo": "Piratas no Brasil: As incríveis histórias dos ladrões dos mares que pilharam nosso litoral",
           "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
           "status": "sucesso",
@@ -568,7 +574,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 4,
+          "erros_consecutivos": 5,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -583,7 +589,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -598,7 +604,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 7,
+      "contador_falhas": 8,
       "metricas_atuais": {
         "menor_preco_geral": 44.72,
         "plataforma_vencedora": "amazon",
@@ -608,7 +614,7 @@
           "amazon": 44.72
         },
         "mediana_amazon_referencia": 44.72,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -634,7 +640,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 7,
+          "erros_consecutivos": 8,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -649,7 +655,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -662,7 +668,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
         "menor_preco_geral": 48.15,
         "plataforma_vencedora": "amazon",
@@ -672,7 +678,7 @@
           "amazon": 48.15
         },
         "mediana_amazon_referencia": 48.15,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -698,7 +704,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -713,7 +719,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -728,17 +734,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 92,
+      "contador_falhas": 93,
       "metricas_atuais": {
-        "menor_preco_geral": 146.15,
+        "menor_preco_geral": 145.18,
         "plataforma_vencedora": "amazon",
-        "media": 146.15,
-        "mediana": 146.15,
+        "media": 145.18,
+        "mediana": 145.18,
         "mediana_por_plataforma": {
-          "amazon": 146.15
+          "amazon": 145.18
         },
-        "mediana_amazon_referencia": 146.15,
-        "mediana_amazon_referencia_em": "2026-12-16T03:45:16-03:00"
+        "mediana_amazon_referencia": 145.18,
+        "mediana_amazon_referencia_em": "2026-12-16T16:06:28-03:00"
       },
       "links": [
         {
@@ -746,7 +752,7 @@
           "url": "https://www.amazon.com.br/dp/8542217497",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 146.15,
+          "preco_atual": 145.18,
           "titulo": "O coração do mundo: Uma nova história universal a partir da rota da seda: o encontro do oriente com o ocidente",
           "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
           "status": "sucesso",
@@ -764,7 +770,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 92,
+          "erros_consecutivos": 93,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -779,7 +785,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
