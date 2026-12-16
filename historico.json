@@ -96,6 +96,12 @@
         "preco": 51.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Roma%3A%20A%20Hist%C3%B3ria%20de%20um%20Imp%C3%A9rio&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-12-16T03:45:16-03:00",
+        "preco": 62.98,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8531613930"
       }
     ],
     "por_plataforma": {
@@ -1244,6 +1250,12 @@
         "preco": 74.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK"
+      },
+      {
+        "timestamp": "2026-12-16T03:45:16-03:00",
+        "preco": 139.7,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -2686,6 +2698,12 @@
         "preco": 26.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-12-16T03:45:16-03:00",
+        "preco": 58.57,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8525058270"
       }
     ],
     "por_plataforma": {
@@ -3068,6 +3086,12 @@
         "preco": 30.96,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+      },
+      {
+        "timestamp": "2026-12-16T03:45:16-03:00",
+        "preco": 44.72,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0GH289VSL"
       }
     ],
     "por_plataforma": {
@@ -3090,6 +3114,11 @@
         {
           "timestamp": "2026-12-07T19:04:47-03:00",
           "preco": 30.96,
+          "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+        },
+        {
+          "timestamp": "2026-12-16T03:45:16-03:00",
+          "preco": 44.72,
           "url": "https://www.amazon.com.br/dp/B0GH289VSL"
         }
       ],
@@ -3133,6 +3162,11 @@
         {
           "timestamp": "2026-12-07T19:04:47-03:00",
           "preco": 30.96,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-16T03:45:16-03:00",
+          "preco": 44.72,
           "plataforma": "amazon"
         }
       ],
@@ -3412,6 +3446,12 @@
         "preco": 145.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
+      },
+      {
+        "timestamp": "2026-12-16T03:45:16-03:00",
+        "preco": 146.15,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
@@ -3434,6 +3474,11 @@
         {
           "timestamp": "2026-12-08T17:54:35-03:00",
           "preco": 145.18,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2026-12-16T03:45:16-03:00",
+          "preco": 146.15,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -3510,6 +3555,11 @@
         {
           "timestamp": "2026-12-08T17:54:35-03:00",
           "preco": 145.18,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-16T03:45:16-03:00",
+          "preco": 146.15,
           "plataforma": "amazon"
         }
       ],

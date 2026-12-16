@@ -2,9 +2,6 @@
   "roma-greg-woolf": {
     "coletas_validas": [
       {
-        "preco": 54.0
-      },
-      {
         "preco": 62.98
       },
       {
@@ -300,6 +297,9 @@
       },
       {
         "preco": 51.0
+      },
+      {
+        "preco": 62.98
       }
     ],
     "abaixo_mediana": "abaixo_mediana:51.00",
@@ -308,9 +308,6 @@
   },
   "alexandre-e-cesar-plutarco": {
     "coletas_validas": [
-      {
-        "preco": 34.9
-      },
       {
         "preco": 44.1
       },
@@ -607,6 +604,9 @@
       },
       {
         "preco": 42.0
+      },
+      {
+        "preco": 26.16
       }
     ],
     "abaixo_mediana": "abaixo_mediana:32.22",
@@ -615,9 +615,6 @@
   "o-jesus-historico-david-flusser": {
     "coletas_validas": [
       {
-        "preco": 84.75
-      },
-      {
         "preco": 97.0
       },
       {
@@ -913,15 +910,15 @@
       },
       {
         "preco": 97.0
+      },
+      {
+        "preco": 78.99
       }
     ],
     "abaixo_mediana": "abaixo_mediana:65.00"
   },
   "pompeia-mary-beard": {
     "coletas_validas": [
-      {
-        "preco": 148.72
-      },
       {
         "preco": 122.82
       },
@@ -1218,6 +1215,9 @@
       },
       {
         "preco": 74.0
+      },
+      {
+        "preco": 139.7
       }
     ],
     "alvo_real": "alvo_real:74.00",
@@ -1227,9 +1227,6 @@
   "teogonia-hesiodo": {
     "coletas_validas": [
       {
-        "preco": 48.86
-      },
-      {
         "preco": 58.9
       },
       {
@@ -1525,6 +1522,9 @@
       },
       {
         "preco": 57.98
+      },
+      {
+        "preco": 43.82
       }
     ]
   },
@@ -1775,15 +1775,15 @@
       },
       {
         "preco": 46.91
+      },
+      {
+        "preco": 46.91
       }
     ],
     "novo_menor": "novo_menor:29.31"
   },
   "o-que-e-a-filosofia-antiga-hadot": {
     "coletas_validas": [
-      {
-        "preco": 78.37
-      },
       {
         "preco": 98.5
       },
@@ -2080,6 +2080,9 @@
       },
       {
         "preco": 98.5
+      },
+      {
+        "preco": 78.37
       }
     ],
     "abaixo_mediana": "abaixo_mediana:75.00",
@@ -2088,9 +2091,6 @@
   "o-anticristo-biografia-almond": {
     "coletas_validas": [
       {
-        "preco": 66.0
-      },
-      {
         "preco": 72.8
       },
       {
@@ -2386,15 +2386,15 @@
       },
       {
         "preco": 71.5
+      },
+      {
+        "preco": 36.4
       }
     ],
     "novo_menor": "novo_menor:66.00"
   },
   "piratas-no-brasil-carvalho": {
     "coletas_validas": [
-      {
-        "preco": 36.0
-      },
       {
         "preco": 36.0
       },
@@ -2691,6 +2691,9 @@
       },
       {
         "preco": 26.0
+      },
+      {
+        "preco": 58.57
       }
     ],
     "abaixo_mediana": "abaixo_mediana:26.00",
@@ -2698,9 +2701,6 @@
   },
   "os-mitos-maias-vozes": {
     "coletas_validas": [
-      {
-        "preco": 44.82
-      },
       {
         "preco": 70.9
       },
@@ -2997,14 +2997,14 @@
       },
       {
         "preco": 70.9
+      },
+      {
+        "preco": 44.72
       }
     ]
   },
   "o-quinto-sol-camilla-townsend": {
     "coletas_validas": [
-      {
-        "preco": 50.7
-      },
       {
         "preco": 79.75
       },
@@ -3301,6 +3301,9 @@
       },
       {
         "preco": 79.75
+      },
+      {
+        "preco": 48.15
       }
     ],
     "novo_menor": "novo_menor:48.06"
@@ -3308,9 +3311,6 @@
   "o-coracao-do-mundo-peter-frankopan": {
     "coletas_validas": [
       {
-        "preco": 115.02
-      },
-      {
         "preco": 126.0
       },
       {
@@ -3606,6 +3606,9 @@
       },
       {
         "preco": 146.0
+      },
+      {
+        "preco": 146.15
       }
     ],
     "novo_menor": "novo_menor:86.00",
