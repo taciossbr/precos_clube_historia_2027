@@ -154,6 +154,11 @@
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 50.0,
           "url": "https://lista.mercadolivre.com.br/roma%3A-a-hist%C3%B3ria-de-um-imp%C3%A9rio-%E2%80%94-greg-woolf"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 84.0,
+          "url": "https://lista.mercadolivre.com.br/roma%3A-a-hist%C3%B3ria-de-um-imp%C3%A9rio-%E2%80%94-greg-woolf"
         }
       ]
     },
@@ -206,6 +211,11 @@
         {
           "timestamp": "2026-11-27T23:09:09-03:00",
           "preco": 50.0,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 84.0,
           "plataforma": "mercado_livre"
         }
       ]
@@ -547,6 +557,13 @@
           "preco": 42.17,
           "url": "https://www.estantevirtual.com.br/livro/alexandre-e-cesar-0B0-5297-000-BK"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 28.55,
+          "url": "https://lista.mercadolivre.com.br/alexandre-e-c%C3%A9sar-%E2%80%94-plutarco"
+        }
       ]
     },
     "por_link": {
@@ -677,6 +694,13 @@
           "timestamp": "2026-11-25T02:03:57-03:00",
           "preco": 42.17,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/alexandre-e-c%C3%A9sar-%E2%80%94-plutarco": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 28.55,
+          "plataforma": "mercado_livre"
         }
       ]
     }
@@ -1412,6 +1436,13 @@
           "preco": 74.0,
           "url": "https://www.estantevirtual.com.br/livro/pompeia-a-vida-de-uma-cidade-romana-06V-7741-000-BK"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 149.62,
+          "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
+        }
       ]
     },
     "por_link": {
@@ -1567,6 +1598,13 @@
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 74.0,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 149.62,
+          "plataforma": "mercado_livre"
         }
       ]
     }
@@ -1778,6 +1816,11 @@
           "timestamp": "2026-11-14T20:08:59-03:00",
           "preco": 52.11,
           "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 45.0,
+          "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
         }
       ]
     },
@@ -1840,6 +1883,11 @@
         {
           "timestamp": "2026-11-14T20:08:59-03:00",
           "preco": 52.11,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 45.0,
           "plataforma": "mercado_livre"
         }
       ]
@@ -1918,6 +1966,12 @@
         "preco": 47.42,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-16T22:02:10-03:00",
+        "preco": 43.58,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/os-trabalhos-e-os-dias-%E2%80%94-hes%C3%ADodo-hedra"
       }
     ],
     "por_plataforma": {
@@ -2226,6 +2280,12 @@
         "preco": 78.37,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8515017857"
+      },
+      {
+        "timestamp": "2026-12-16T22:02:10-03:00",
+        "preco": 42.0,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot"
       }
     ],
     "por_plataforma": {
@@ -2347,6 +2407,13 @@
           "preco": 98.5,
           "url": "https://www.estantevirtual.com.br/livro/o-que-e-a-filosofia-antiga-08V-7398-000-BK"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 42.0,
+          "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot"
+        }
       ]
     },
     "por_link": {
@@ -2467,6 +2534,13 @@
           "timestamp": "2026-12-06T22:23:17-03:00",
           "preco": 98.5,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 42.0,
+          "plataforma": "mercado_livre"
         }
       ]
     }
@@ -2640,6 +2714,13 @@
           "preco": 71.5,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Anticristo%3A%20Uma%20Biografia%20%E2%80%94%20Philip%20C.%20Almond&searchField=titulo-autor&sort=lowest-first"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 282.5,
+          "url": "https://lista.mercadolivre.com.br/o-anticristo%3A-uma-biografia-%E2%80%94-philip-c.-almond"
+        }
       ]
     },
     "por_link": {
@@ -2676,6 +2757,13 @@
           "preco": 71.5,
           "plataforma": "estante_virtual"
         }
+      ],
+      "https://lista.mercadolivre.com.br/o-anticristo%3A-uma-biografia-%E2%80%94-philip-c.-almond": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 282.5,
+          "plataforma": "mercado_livre"
+        }
       ]
     }
   },
@@ -2710,6 +2798,12 @@
         "preco": 89.82,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8525058270"
+      },
+      {
+        "timestamp": "2026-12-16T22:02:10-03:00",
+        "preco": 30.0,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho"
       }
     ],
     "por_plataforma": {
@@ -2817,6 +2911,11 @@
         {
           "timestamp": "2026-12-16T16:06:28-03:00",
           "preco": 89.82,
+          "url": "https://www.amazon.com.br/dp/8525058270"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 76.07,
           "url": "https://www.amazon.com.br/dp/8525058270"
         }
       ],
@@ -2945,6 +3044,11 @@
         {
           "timestamp": "2026-12-16T16:06:28-03:00",
           "preco": 89.82,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 76.07,
           "plataforma": "amazon"
         }
       ],
@@ -3342,6 +3446,13 @@
           "preco": 79.75,
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Quinto%20Sol%3A%20Uma%20Nova%20Hist%C3%B3ria%20dos%20Astecas%20%E2%80%94%20Camilla%20Townsend&searchField=titulo-autor"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 61.01,
+          "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend"
+        }
       ]
     },
     "por_link": {
@@ -3367,6 +3478,13 @@
           "timestamp": "2026-11-01T19:41:25-03:00",
           "preco": 79.75,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 61.01,
+          "plataforma": "mercado_livre"
         }
       ]
     }
@@ -3474,6 +3592,12 @@
         "preco": 145.18,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2026-12-16T22:02:10-03:00",
+        "preco": 136.02,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
@@ -3506,6 +3630,11 @@
         {
           "timestamp": "2026-12-16T16:06:28-03:00",
           "preco": 145.18,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 136.02,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -3560,6 +3689,13 @@
           "preco": 146.0,
           "url": "https://www.estantevirtual.com.br/livro/o-coracao-do-mundo-07Y-5190-000-BK"
         }
+      ],
+      "mercado_livre": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 152.72,
+          "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan"
+        }
       ]
     },
     "por_link": {
@@ -3592,6 +3728,11 @@
         {
           "timestamp": "2026-12-16T16:06:28-03:00",
           "preco": 145.18,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 136.02,
           "plataforma": "amazon"
         }
       ],
@@ -3645,6 +3786,13 @@
           "timestamp": "2026-12-14T05:45:23-03:00",
           "preco": 146.0,
           "plataforma": "estante_virtual"
+        }
+      ],
+      "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan": [
+        {
+          "timestamp": "2026-12-16T22:02:10-03:00",
+          "preco": 152.72,
+          "plataforma": "mercado_livre"
         }
       ]
     }
