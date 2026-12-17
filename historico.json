@@ -1972,6 +1972,12 @@
         "preco": 43.58,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/os-trabalhos-e-os-dias-%E2%80%94-hes%C3%ADodo-hedra"
+      },
+      {
+        "timestamp": "2026-12-17T12:17:20-03:00",
+        "preco": 46.91,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -2286,6 +2292,12 @@
         "preco": 42.0,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot"
+      },
+      {
+        "timestamp": "2026-12-17T12:17:20-03:00",
+        "preco": 78.37,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8515017857"
       }
     ],
     "por_plataforma": {
@@ -2804,6 +2816,12 @@
         "preco": 30.0,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho"
+      },
+      {
+        "timestamp": "2026-12-17T12:17:20-03:00",
+        "preco": 76.07,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8525058270"
       }
     ],
     "por_plataforma": {
@@ -3598,6 +3616,12 @@
         "preco": 136.02,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2026-12-17T12:17:20-03:00",
+        "preco": 145.18,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
@@ -3635,6 +3659,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 136.02,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2026-12-17T12:17:20-03:00",
+          "preco": 145.18,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -3733,6 +3762,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 136.02,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-17T12:17:20-03:00",
+          "preco": 145.18,
           "plataforma": "amazon"
         }
       ],
