@@ -102,6 +102,12 @@
         "preco": 62.98,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8531613930"
+      },
+      {
+        "timestamp": "2026-12-19T11:24:24-03:00",
+        "preco": 84.0,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/roma%3A-a-hist%C3%B3ria-de-um-imp%C3%A9rio-%E2%80%94-greg-woolf"
       }
     ],
     "por_plataforma": {
@@ -1302,6 +1308,12 @@
         "preco": 139.7,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-19T11:24:24-03:00",
+        "preco": 149.62,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
       }
     ],
     "por_plataforma": {
@@ -3334,6 +3346,12 @@
         "preco": 22.9,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
+      },
+      {
+        "timestamp": "2026-12-19T11:24:24-03:00",
+        "preco": 48.54,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0GH289VSL"
       }
     ],
     "por_plataforma": {
@@ -3362,6 +3380,11 @@
           "timestamp": "2026-12-16T03:45:16-03:00",
           "preco": 44.72,
           "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+        },
+        {
+          "timestamp": "2026-12-19T11:24:24-03:00",
+          "preco": 48.54,
+          "url": "https://www.amazon.com.br/dp/B0GH289VSL"
         }
       ],
       "estante_virtual": [
@@ -3385,6 +3408,11 @@
         {
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 22.9,
+          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
+        },
+        {
+          "timestamp": "2026-12-19T11:24:24-03:00",
+          "preco": 75.0,
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
         }
       ]
@@ -3415,6 +3443,11 @@
           "timestamp": "2026-12-16T03:45:16-03:00",
           "preco": 44.72,
           "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-19T11:24:24-03:00",
+          "preco": 48.54,
+          "plataforma": "amazon"
         }
       ],
       "https://www.estantevirtual.com.br/livro/os-mitos-maias-NVV-7604-000-BK": [
@@ -3438,6 +3471,11 @@
         {
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 22.9,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-19T11:24:24-03:00",
+          "preco": 75.0,
           "plataforma": "mercado_livre"
         }
       ]
@@ -3746,6 +3784,12 @@
         "preco": 145.18,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2026-12-19T11:24:24-03:00",
+        "preco": 152.72,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan"
       }
     ],
     "por_plataforma": {
