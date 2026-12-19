@@ -432,6 +432,12 @@
         "preco": 29.99,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2026-12-19T02:29:13-03:00",
+        "preco": 28.55,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/alexandre-e-c%C3%A9sar-%E2%80%94-plutarco"
       }
     ],
     "por_plataforma": {
@@ -1770,6 +1776,12 @@
         "preco": 43.82,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705585"
+      },
+      {
+        "timestamp": "2026-12-19T02:29:13-03:00",
+        "preco": 37.31,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
       }
     ],
     "por_plataforma": {
@@ -1836,6 +1848,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 45.0,
+          "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 37.31,
           "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
         }
       ]
@@ -1904,6 +1921,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 45.0,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 37.31,
           "plataforma": "mercado_livre"
         }
       ]
@@ -2006,6 +2028,12 @@
         "preco": 46.91,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-19T02:29:13-03:00",
+        "preco": 43.58,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/os-trabalhos-e-os-dias-%E2%80%94-hes%C3%ADodo-hedra"
       }
     ],
     "por_plataforma": {
@@ -2346,6 +2374,12 @@
         "preco": 78.37,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8515017857"
+      },
+      {
+        "timestamp": "2026-12-19T02:29:13-03:00",
+        "preco": 42.0,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot"
       }
     ],
     "por_plataforma": {
@@ -3294,6 +3328,12 @@
         "preco": 44.72,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+      },
+      {
+        "timestamp": "2026-12-19T02:29:13-03:00",
+        "preco": 22.9,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
       }
     ],
     "por_plataforma": {
@@ -3340,6 +3380,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 59.99,
+          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 22.9,
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
         }
       ]
@@ -3388,6 +3433,11 @@
         {
           "timestamp": "2026-12-10T11:40:53-03:00",
           "preco": 59.99,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 22.9,
           "plataforma": "mercado_livre"
         }
       ]
@@ -3534,6 +3584,11 @@
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 61.01,
           "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 61.98,
+          "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend"
         }
       ]
     },
@@ -3566,6 +3621,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 61.01,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-19T02:29:13-03:00",
+          "preco": 61.98,
           "plataforma": "mercado_livre"
         }
       ]

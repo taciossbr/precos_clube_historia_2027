@@ -1,9 +1,9 @@
 {
-  "ultima_atualizacao": "2026-12-18T19:59:06-03:00",
+  "ultima_atualizacao": "2026-12-19T02:29:13-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
-    "produtos_com_falha": 12
+    "produtos_com_falha": 11
   },
   "produtos": [
     {
@@ -14,17 +14,18 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 32,
+      "contador_falhas": 33,
       "metricas_atuais": {
         "menor_preco_geral": 62.98,
         "plataforma_vencedora": "amazon",
-        "media": 62.98,
-        "mediana": 62.98,
+        "media": 73.49,
+        "mediana": 73.49,
         "mediana_por_plataforma": {
-          "amazon": 62.98
+          "amazon": 62.98,
+          "mercado_livre": 84.0
         },
         "mediana_amazon_referencia": 62.98,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -45,15 +46,57 @@
           "url": "https://lista.mercadolivre.com.br/roma%3A-a-hist%C3%B3ria-de-um-imp%C3%A9rio-%E2%80%94-greg-woolf",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 84.0,
+          "titulo": "Roma - Woolf, Greg - Grupo Editorial Pensamento - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 84.0,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Roma - Woolf, Greg - Grupo Editorial Pensamento - Capa Mole",
+              "valor_sem_frete": 84.0,
+              "preco_total": 84.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/roma-woolf-greg-grupo-editorial-pensamento-capa-mole/p/MLB19420742#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=478aea3b-3ec5-45de-a923-897fffe7b520&overlay_label_capability=not_apply&wid=MLB5238970344&sid=search"
+            },
+            {
+              "titulo": "Roma - A Historia De Um Império",
+              "valor_sem_frete": 84.0,
+              "preco_total": 84.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-a-historia-de-um-imperio/up/MLBU6217341989#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=478aea3b-3ec5-45de-a923-897fffe7b520&overlay_label_capability=not_apply&wid=MLB8134339016&sid=search"
+            },
+            {
+              "titulo": "Roma - A Historia De Um Imperio - Woolf, Greg - Cultrix",
+              "valor_sem_frete": 374.25,
+              "preco_total": 374.25,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-a-historia-de-um-imperio-woolf-greg-cultrix/up/MLBU4949037982#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=478aea3b-3ec5-45de-a923-897fffe7b520&overlay_label_capability=not_apply&wid=MLB7509213510&sid=search"
+            },
+            {
+              "titulo": "Roma - Woolf, Greg - Grupo Editorial Pensamento - Capa M Top",
+              "valor_sem_frete": 374.25,
+              "preco_total": 374.25,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/roma-woolf-greg-grupo-editorial-pensamento-capa-m-top/up/MLBU5824384367#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=product&tracking_id=478aea3b-3ec5-45de-a923-897fffe7b520&overlay_label_capability=not_apply&wid=MLB7975623120&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -65,7 +108,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,17 +123,18 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
-        "menor_preco_geral": 29.99,
-        "plataforma_vencedora": "amazon",
-        "media": 29.99,
-        "mediana": 29.99,
+        "menor_preco_geral": 28.55,
+        "plataforma_vencedora": "mercado_livre",
+        "media": 29.27,
+        "mediana": 29.27,
         "mediana_por_plataforma": {
-          "amazon": 29.99
+          "amazon": 29.99,
+          "mercado_livre": 28.55
         },
         "mediana_amazon_referencia": 29.99,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -111,15 +155,66 @@
           "url": "https://lista.mercadolivre.com.br/alexandre-e-c%C3%A9sar-%E2%80%94-plutarco",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 28.55,
+          "titulo": "Alexandre E César, De Plutarco. Editorial Nova Fronteira, Capa Mole, Edição 2022-09-20 00:00:00 Em Português",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 28.55,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Alexandre E César, De Plutarco. Editorial Nova Fronteira, Capa Mole, Edição 2022-09-20 00:00:00 Em Português",
+              "valor_sem_frete": 28.55,
+              "preco_total": 28.55,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/alexandre-e-cesar-de-plutarco-editorial-nova-fronteira-capa-mole-edicao-2022-09-20-000000-em-portugues/p/MLB42123871#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=c8accd9a-c4cc-4203-bb8f-9fef19d77261&overlay_label_capability=not_apply&wid=MLB4722621489&sid=search"
+            },
+            {
+              "titulo": "Vidas paralelas: alexandre e césar - Plutarco - L&PM - Capa Mole",
+              "valor_sem_frete": 33.08,
+              "preco_total": 33.08,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/vidas-paralelas-alexandre-e-cesar-plutarco-lpm-capa-mole/p/MLB19189469#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=c8accd9a-c4cc-4203-bb8f-9fef19d77261&overlay_label_capability=not_apply&wid=MLB6948825952&sid=search"
+            },
+            {
+              "titulo": "Alexandre & Júlio César: As vidas dos nobres gregos e romanos (vol. 2) - Plutarco - Edições DI - Capa Mole",
+              "valor_sem_frete": 44.08,
+              "preco_total": 44.08,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/alexandre-julio-cesar-as-vidas-dos-nobres-gregos-e-romanos-vol-2-plutarco-edicoes-di-capa-mole/p/MLB74779111#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=c8accd9a-c4cc-4203-bb8f-9fef19d77261&overlay_label_capability=not_apply&wid=MLB7389769638&sid=search"
+            },
+            {
+              "titulo": "Clássicos Para Todos - Alexandre E César",
+              "valor_sem_frete": 34.9,
+              "preco_total": 34.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/classicos-para-todos-alexandre-e-cesar/up/MLBU6218861891#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=c8accd9a-c4cc-4203-bb8f-9fef19d77261&overlay_label_capability=not_apply&wid=MLB8134821814&sid=search"
+            },
+            {
+              "titulo": "Alexandre E Cesar- Vidas Paralelas - Pocket",
+              "valor_sem_frete": 39.9,
+              "preco_total": 39.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/alexandre-e-cesar-vidas-paralelas-pocket/up/MLBU4574512680#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=c8accd9a-c4cc-4203-bb8f-9fef19d77261&overlay_label_capability=not_apply&wid=MLB4986801131&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -131,7 +226,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -144,17 +239,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 28,
+      "contador_falhas": 29,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
         "media": 78.99,
         "mediana": 78.99,
         "mediana_por_plataforma": {
-          "amazon": 78.99
+          "amazon": 78.99,
+          "mercado_livre": 78.99
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -175,15 +271,48 @@
           "url": "https://lista.mercadolivre.com.br/o-jesus-hist%C3%B3rico-%E2%80%94-david-flusser",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 78.99,
+          "titulo": "Jesus - Flusser, David - Perspectiva - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 78.99,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 3,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Jesus - Flusser, David - Perspectiva - Capa Mole",
+              "valor_sem_frete": 78.99,
+              "preco_total": 78.99,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/jesus-flusser-david-perspectiva-capa-mole/p/MLB19400549#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=909aa0aa-55e1-43a7-a83b-b7c3f25186b2&overlay_label_capability=not_apply&wid=MLB4321883799&sid=search"
+            },
+            {
+              "titulo": "Jesus - (perspectiva)",
+              "valor_sem_frete": 109.9,
+              "preco_total": 109.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/jesus-perspectiva/up/MLBU1924861874#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=909aa0aa-55e1-43a7-a83b-b7c3f25186b2&overlay_label_capability=not_apply&wid=MLB1920378574&sid=search"
+            },
+            {
+              "titulo": "Livro - Jesus - David Flusser - Editora Perspectiva - Seminovo",
+              "valor_sem_frete": 89.0,
+              "preco_total": 89.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/livro-jesus-david-flusser-editora-perspectiva-seminovo/up/MLBU3414359574#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=909aa0aa-55e1-43a7-a83b-b7c3f25186b2&overlay_label_capability=not_apply&wid=MLB5681630818&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -195,7 +324,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +339,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,7 +352,7 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
         "menor_preco_geral": 139.85,
         "plataforma_vencedora": "amazon",
@@ -233,7 +362,7 @@
           "amazon": 139.85
         },
         "mediana_amazon_referencia": 139.85,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -259,8 +388,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 6,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: Chromium móvel: Falha do Playwright ao aguardar os resultados da busca: Page.content: Unable to retrieve content because the page is navigating and changing the content..",
           "top_n": 5,
           "top_n_resultados": []
         },
@@ -274,7 +403,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,17 +416,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 64,
+      "contador_falhas": 65,
       "metricas_atuais": {
-        "menor_preco_geral": 43.82,
-        "plataforma_vencedora": "amazon",
-        "media": 43.82,
-        "mediana": 43.82,
+        "menor_preco_geral": 37.31,
+        "plataforma_vencedora": "mercado_livre",
+        "media": 40.57,
+        "mediana": 40.57,
         "mediana_por_plataforma": {
-          "amazon": 43.82
+          "amazon": 43.82,
+          "mercado_livre": 37.31
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -318,15 +448,57 @@
           "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 37.31,
+          "titulo": "Livro Teogonia, de Hesíodo, vol. 307. Editorial Editora Martin Claret Ltda, tapa mole, en português (2014)",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 37.31,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Teogonia - Hesíodo - Edlab - Capa Mole",
+              "valor_sem_frete": 52.98,
+              "preco_total": 52.98,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/teogonia-hesiodo-edlab-capa-mole/p/MLB26352989#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=6dc06361-24c6-4af9-94e1-a8d28e8e4df4&overlay_label_capability=not_apply&wid=MLB4652591554&sid=search"
+            },
+            {
+              "titulo": "Teogonia: Hesíodo, De Hesíodo. Editora Kotter Editorial, Capa Mole Em Português",
+              "valor_sem_frete": 45.0,
+              "preco_total": 45.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/teogonia-hesiodo-de-hesiodo-editora-kotter-editorial-capa-mole-em-portugues/p/MLB25485713#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=6dc06361-24c6-4af9-94e1-a8d28e8e4df4&overlay_label_capability=not_apply&wid=MLB6819440526&sid=search"
+            },
+            {
+              "titulo": "Teogonia",
+              "valor_sem_frete": 54.9,
+              "preco_total": 54.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/teogonia/up/MLBU6214110313#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=6dc06361-24c6-4af9-94e1-a8d28e8e4df4&overlay_label_capability=not_apply&wid=MLB8133291706&sid=search"
+            },
+            {
+              "titulo": "Livro Teogonia, de Hesíodo, vol. 307. Editorial Editora Martin Claret Ltda, tapa mole, en português (2014)",
+              "valor_sem_frete": 37.31,
+              "preco_total": 37.31,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/livro-teogonia-de-hesiodo-vol-307-editorial-editora-martin-claret-ltda-tapa-mole-en-portugues-2014/p/MLB19177021#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=6dc06361-24c6-4af9-94e1-a8d28e8e4df4&overlay_label_capability=not_apply&wid=MLB4471942119&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -338,7 +510,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,17 +523,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 5,
+      "contador_falhas": 0,
       "metricas_atuais": {
-        "menor_preco_geral": 47.42,
-        "plataforma_vencedora": "amazon",
-        "media": 47.42,
-        "mediana": 47.42,
+        "menor_preco_geral": 43.58,
+        "plataforma_vencedora": "mercado_livre",
+        "media": 45.5,
+        "mediana": 45.5,
         "mediana_por_plataforma": {
-          "amazon": 47.42
+          "amazon": 47.42,
+          "mercado_livre": 43.58
         },
         "mediana_amazon_referencia": 47.42,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -382,15 +555,48 @@
           "url": "https://lista.mercadolivre.com.br/os-trabalhos-e-os-dias-%E2%80%94-hes%C3%ADodo-hedra",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 43.58,
+          "titulo": "Trabalhos e dias - Hesíodo - Edlab - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 43.58,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Trabalhos e dias - Hesíodo - Edlab - Capa Mole",
+              "valor_sem_frete": 43.58,
+              "preco_total": 43.58,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/trabalhos-e-dias-hesiodo-edlab-capa-mole/p/MLB40857863#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=65ecf581-67c1-410c-b45c-0db2b5b099b4&overlay_label_capability=not_apply&wid=MLB5397399768&sid=search"
+            },
+            {
+              "titulo": "Livro Trabalhos E Dias - Hesiodo - Hedra",
+              "valor_sem_frete": 125.82,
+              "preco_total": 125.82,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/livro-trabalhos-e-dias-hesiodo-hedra/up/MLBU5706759817#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=65ecf581-67c1-410c-b45c-0db2b5b099b4&overlay_label_capability=not_apply&wid=MLB5488584669&sid=search"
+            },
+            {
+              "titulo": "Os Trabalhos E Os Dias - Hesíodo - Iluminuras - Capa Mole",
+              "valor_sem_frete": 240.75,
+              "preco_total": 240.75,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-trabalhos-e-os-dias-hesiodo-iluminuras-capa-mole/up/MLBU6355221842#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=65ecf581-67c1-410c-b45c-0db2b5b099b4&overlay_label_capability=not_apply&wid=MLB5705320307&sid=search"
+            }
+          ]
         }
       ]
     },
@@ -402,17 +608,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
-        "menor_preco_geral": 78.37,
-        "plataforma_vencedora": "amazon",
-        "media": 78.37,
-        "mediana": 78.37,
+        "menor_preco_geral": 42.0,
+        "plataforma_vencedora": "mercado_livre",
+        "media": 60.19,
+        "mediana": 60.19,
         "mediana_por_plataforma": {
-          "amazon": 78.37
+          "amazon": 78.37,
+          "mercado_livre": 42.0
         },
         "mediana_amazon_referencia": 78.37,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -433,15 +640,57 @@
           "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 42.0,
+          "titulo": "Livro: Qu'est-ce Que La Philosophie Antique?  Pierre Hadot",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 42.0,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 7,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "O que é a filosofia antiga? - Hadot, Pierre - Edições Loyola - Capa Mole",
+              "valor_sem_frete": 117.74,
+              "preco_total": 117.74,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/o-que-e-a-filosofia-antiga-hadot-pierre-edicoes-loyola-capa-mole/p/MLB19414915#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=9bbb5b4c-a876-4a65-aefa-37b523b6afc0&overlay_label_capability=not_apply&wid=MLB7302185924&sid=search"
+            },
+            {
+              "titulo": "A filosofia como maneira de viver - Hadot, Pierre - Kírion - Capa Mole",
+              "valor_sem_frete": 61.0,
+              "preco_total": 61.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/a-filosofia-como-maneira-de-viver-hadot-pierre-kirion-capa-mole/p/MLB63582039#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=9bbb5b4c-a876-4a65-aefa-37b523b6afc0&overlay_label_capability=not_apply&wid=&sid=search"
+            },
+            {
+              "titulo": "Filosofia Como Maneira De Viver - Pierre Hadot",
+              "valor_sem_frete": 150.0,
+              "preco_total": 150.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/filosofia-como-maneira-de-viver-pierre-hadot/up/MLBU6350206025#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=9bbb5b4c-a876-4a65-aefa-37b523b6afc0&overlay_label_capability=not_apply&wid=MLB8183185876&sid=search"
+            },
+            {
+              "titulo": "Livro: Qu'est-ce Que La Philosophie Antique?  Pierre Hadot",
+              "valor_sem_frete": 42.0,
+              "preco_total": 42.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/livro-quest-ce-que-la-philosophie-antique-pierre-hadot/up/MLBU1718299933#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9bbb5b4c-a876-4a65-aefa-37b523b6afc0&overlay_label_capability=not_apply&wid=MLB2611105018&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -453,7 +702,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -466,17 +715,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
-        "media": 36.4,
-        "mediana": 36.4,
+        "media": 159.45,
+        "mediana": 159.45,
         "mediana_por_plataforma": {
-          "amazon": 36.4
+          "amazon": 36.4,
+          "mercado_livre": 282.5
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -497,15 +747,30 @@
           "url": "https://lista.mercadolivre.com.br/o-anticristo%3A-uma-biografia-%E2%80%94-philip-c.-almond",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 282.5,
+          "titulo": "O Anticristo: Uma Biografia, De Philip C. Almond., Vol. 1. E",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 282.5,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "O Anticristo: Uma Biografia, De Philip C. Almond., Vol. 1. E",
+              "valor_sem_frete": 282.5,
+              "preco_total": 282.5,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/o-anticristo-uma-biografia-de-philip-c-almond-vol-1-e/up/MLBU4270632611#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=9322aad1-36f2-433f-b3b2-6cd4c43dda2c&overlay_label_capability=not_apply&wid=MLB4878943951&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -517,7 +782,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -532,7 +797,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 11,
+      "contador_falhas": 12,
       "metricas_atuais": {
         "menor_preco_geral": 51.51,
         "plataforma_vencedora": "mercado_livre",
@@ -543,7 +808,7 @@
           "mercado_livre": 51.51
         },
         "mediana_amazon_referencia": 76.07,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -580,21 +845,12 @@
           "top_n_resultados": [
             {
               "titulo": "Piratas no Brasil - França, Jean Marcel Carvalho - Globo Livros - Capa Mole",
-              "valor_sem_frete": 78.99,
-              "preco_total": 78.99,
+              "valor_sem_frete": 98.0,
+              "preco_total": 98.0,
               "frete_aplicado": 0.0,
               "frete_presumido": true,
               "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-livros-capa-mole/p/MLB19190673#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=d8023ca1-b72e-46ee-823d-312238d6f194&overlay_label_capability=not_apply&wid=MLB2835708073&sid=search"
-            },
-            {
-              "titulo": "Piratas no Brasil - França, Jean Marcel Carvalho - Globo Livros - Capa Mole",
-              "valor_sem_frete": 78.99,
-              "preco_total": 78.99,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-livros-capa-mole/p/MLB19190673#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=d8023ca1-b72e-46ee-823d-312238d6f194&overlay_label_capability=not_apply&wid=MLB2835708073&sid=search"
+              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-livros-capa-mole/p/MLB19190673#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=2b6f4813-21f8-4b0d-9d0a-fdadc7e8afbd&overlay_label_capability=not_apply&wid=MLB4111444899&sid=search"
             },
             {
               "titulo": "Livro Piratas No Brasil - Jean Marcel Carval",
@@ -603,16 +859,7 @@
               "frete_aplicado": 0.0,
               "frete_presumido": true,
               "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-carval/up/MLBU5270886621#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=d8023ca1-b72e-46ee-823d-312238d6f194&overlay_label_capability=not_apply&wid=MLB5292290037&sid=search"
-            },
-            {
-              "titulo": "Livro Piratas No Brasil - Jean Marcel Carval",
-              "valor_sem_frete": 77.88,
-              "preco_total": 77.88,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-carval/up/MLBU5270886621#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=d8023ca1-b72e-46ee-823d-312238d6f194&overlay_label_capability=not_apply&wid=MLB5292290037&sid=search"
+              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-carval/up/MLBU5270886621#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=2b6f4813-21f8-4b0d-9d0a-fdadc7e8afbd&overlay_label_capability=not_apply&wid=MLB5292290037&sid=search"
             },
             {
               "titulo": "Livro Piratas No Brasil  - Jean Marcel  -semi Novo",
@@ -621,7 +868,25 @@
               "frete_aplicado": 0.0,
               "frete_presumido": true,
               "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-semi-novo/up/MLBU1101440834#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=3&type=product&tracking_id=d8023ca1-b72e-46ee-823d-312238d6f194&overlay_label_capability=not_apply&wid=MLB2042419247&sid=search"
+              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-semi-novo/up/MLBU1101440834#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=2b6f4813-21f8-4b0d-9d0a-fdadc7e8afbd&overlay_label_capability=not_apply&wid=MLB2042419247&sid=search"
+            },
+            {
+              "titulo": "História da maconha no Brasil - França, Jean Marcel Carvalho - Editora Jandaíra - Capa Mole",
+              "valor_sem_frete": 52.6,
+              "preco_total": 52.6,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/historia-da-maconha-no-brasil-franca-jean-marcel-carvalho-editora-jandaira-capa-mole/p/MLB19420067#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=2b6f4813-21f8-4b0d-9d0a-fdadc7e8afbd&overlay_label_capability=not_apply&wid=MLB7427927518&sid=search"
+            },
+            {
+              "titulo": "Franceses no Brasil: cartas e relatos, 1817-1828 - Chão Editora - Capa Mole",
+              "valor_sem_frete": 53.68,
+              "preco_total": 53.68,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/franceses-no-brasil-cartas-e-relatos-1817-1828-chao-editora-capa-mole/p/MLB19405812#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=2b6f4813-21f8-4b0d-9d0a-fdadc7e8afbd&overlay_label_capability=not_apply&wid=MLB7428925642&sid=search"
             }
           ]
         },
@@ -635,7 +900,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -650,17 +915,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 14,
+      "contador_falhas": 15,
       "metricas_atuais": {
-        "menor_preco_geral": 44.72,
-        "plataforma_vencedora": "amazon",
-        "media": 44.72,
-        "mediana": 44.72,
+        "menor_preco_geral": 22.9,
+        "plataforma_vencedora": "mercado_livre",
+        "media": 33.81,
+        "mediana": 33.81,
         "mediana_por_plataforma": {
-          "amazon": 44.72
+          "amazon": 44.72,
+          "mercado_livre": 22.9
         },
         "mediana_amazon_referencia": 44.72,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -681,15 +947,66 @@
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 22.9,
+          "titulo": "Perdendo O Medo Da Anestesia Mitos E Verdades Maria Do Patrocínio S. Maia Lopes - Neta Ed. Ottoni Editora Em Português 2000 (Recondicionado)",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 14,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 22.9,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-maias-matsumoto-mallory-editora-vozes-capa-dura/p/MLB66802032#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=6db7c95f-6a7a-41be-a56f-9c984c9201e7&overlay_label_capability=not_apply&wid=MLB6587861830&sid=search"
+            },
+            {
+              "titulo": "Os mitos astecas - CamillaTownsend - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-astecas-camillatownsend-editora-vozes-capa-dura/p/MLB45298875#polycard_client=search-desktop&float_highlight=last_units&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=6db7c95f-6a7a-41be-a56f-9c984c9201e7&overlay_label_capability=not_apply&wid=MLB4111442205&sid=search"
+            },
+            {
+              "titulo": "Os mitos chineses - Liu, Tao Tao - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-chineses-liu-tao-tao-editora-vozes-capa-dura/p/MLB38678835#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=6db7c95f-6a7a-41be-a56f-9c984c9201e7&overlay_label_capability=not_apply&wid=MLB5282806578&sid=search"
+            },
+            {
+              "titulo": "Perdendo O Medo Da Anestesia Mitos E Verdades Maria Do Patrocínio S. Maia Lopes - Neta Ed. Ottoni Editora Em Português 2000 (Recondicionado)",
+              "valor_sem_frete": 22.9,
+              "preco_total": 22.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/perdendo-o-medo-da-anestesia-mitos-e-verdades-maria-do-patrocinio-s-maia-lopes-neta-ed-ottoni-editora-em-portugues-2000-recondicionado/up/MLBU3096877571#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=6db7c95f-6a7a-41be-a56f-9c984c9201e7&overlay_label_capability=not_apply&wid=MLB5336578838&sid=search"
+            },
+            {
+              "titulo": "Os mitos gregos e romanos - Matyszak, Philip - Editora Vozes - Capa Dura",
+              "valor_sem_frete": 75.0,
+              "preco_total": 75.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/os-mitos-gregos-e-romanos-matyszak-philip-editora-vozes-capa-dura/p/MLB30292255#polycard_client=search-desktop&float_highlight=last_unit&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=6db7c95f-6a7a-41be-a56f-9c984c9201e7&overlay_label_capability=not_apply&wid=MLB5109933744&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -701,7 +1018,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -714,17 +1031,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
         "menor_preco_geral": 48.15,
         "plataforma_vencedora": "amazon",
-        "media": 48.15,
-        "mediana": 48.15,
+        "media": 55.07,
+        "mediana": 55.07,
         "mediana_por_plataforma": {
-          "amazon": 48.15
+          "amazon": 48.15,
+          "mercado_livre": 61.98
         },
         "mediana_amazon_referencia": 48.15,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -745,15 +1063,57 @@
           "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 61.98,
+          "titulo": "O quinto sol - Townsend, Camila - Editora Vozes - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 61.98,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "O quinto sol - Townsend, Camila - Editora Vozes - Capa Mole",
+              "valor_sem_frete": 61.98,
+              "preco_total": 61.98,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/p/MLB72949199#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=520bc80c-c32e-4f71-a3cc-3510bf708f53&overlay_label_capability=not_apply&wid=MLB4904355253&sid=search"
+            },
+            {
+              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
+              "valor_sem_frete": 239.55,
+              "preco_total": 239.55,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU6110492826#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=520bc80c-c32e-4f71-a3cc-3510bf708f53&overlay_label_capability=not_apply&wid=MLB8075773536&sid=search"
+            },
+            {
+              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
+              "valor_sem_frete": 239.55,
+              "preco_total": 239.55,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU5734031223#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=520bc80c-c32e-4f71-a3cc-3510bf708f53&overlay_label_capability=not_apply&wid=MLB5500630829&sid=search"
+            },
+            {
+              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
+              "valor_sem_frete": 239.55,
+              "preco_total": 239.55,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU5751320750#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=520bc80c-c32e-4f71-a3cc-3510bf708f53&overlay_label_capability=not_apply&wid=MLB7911300112&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -765,7 +1125,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -780,17 +1140,18 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 99,
+      "contador_falhas": 100,
       "metricas_atuais": {
         "menor_preco_geral": 145.18,
         "plataforma_vencedora": "amazon",
-        "media": 145.18,
-        "mediana": 145.18,
+        "media": 148.95,
+        "mediana": 148.95,
         "mediana_por_plataforma": {
-          "amazon": 145.18
+          "amazon": 145.18,
+          "mercado_livre": 152.72
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-18T19:59:06-03:00"
+        "mediana_amazon_referencia_em": "2026-12-19T02:29:13-03:00"
       },
       "links": [
         {
@@ -811,15 +1172,48 @@
           "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 152.72,
+          "titulo": "O coração do mundo - Frankopan, Peter - Crítica - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 152.72,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 3,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "O coração do mundo - Frankopan, Peter - Crítica - Capa Mole",
+              "valor_sem_frete": 152.72,
+              "preco_total": 152.72,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/o-coracao-do-mundo-frankopan-peter-critica-capa-mole/p/MLB21578983#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=2437e41a-852f-4ab4-84a6-8a059b5ae225&overlay_label_capability=not_apply&wid=MLB7169959898&sid=search"
+            },
+            {
+              "titulo": "O Coração Do Mundo",
+              "valor_sem_frete": 190.9,
+              "preco_total": 190.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/o-coracao-do-mundo/up/MLBU1094971701#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=2437e41a-852f-4ab4-84a6-8a059b5ae225&overlay_label_capability=not_apply&wid=MLB1677096747&sid=search"
+            },
+            {
+              "titulo": "Livro - O Coração Do Mundo",
+              "valor_sem_frete": 549.0,
+              "preco_total": 549.0,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/livro-o-coracao-do-mundo/p/MLB72027070#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=2437e41a-852f-4ab4-84a6-8a059b5ae225&overlay_label_capability=not_apply&wid=MLB4737295125&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -831,7 +1225,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
