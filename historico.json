@@ -1890,6 +1890,11 @@
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 37.31,
           "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
+        },
+        {
+          "timestamp": "2026-12-20T11:44:50-03:00",
+          "preco": 45.0,
+          "url": "https://lista.mercadolivre.com.br/teogonia-%E2%80%94-hes%C3%ADodo-hedra"
         }
       ]
     },
@@ -1962,6 +1967,11 @@
         {
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 37.31,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-20T11:44:50-03:00",
+          "preco": 45.0,
           "plataforma": "mercado_livre"
         }
       ]
