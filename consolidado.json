@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-21T15:05:19-03:00",
+  "ultima_atualizacao": "2026-12-21T22:41:38-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 40,
+      "contador_falhas": 41,
       "metricas_atuais": {
         "menor_preco_geral": 62.45,
         "plataforma_vencedora": "amazon",
@@ -24,7 +24,7 @@
           "amazon": 62.45
         },
         "mediana_amazon_referencia": 62.45,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,17 +80,17 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
-        "menor_preco_geral": 29.99,
+        "menor_preco_geral": 26.16,
         "plataforma_vencedora": "amazon",
-        "media": 29.99,
-        "mediana": 29.99,
+        "media": 26.16,
+        "mediana": 26.16,
         "mediana_por_plataforma": {
-          "amazon": 29.99
+          "amazon": 26.16
         },
-        "mediana_amazon_referencia": 29.99,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia": 26.16,
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -98,7 +98,7 @@
           "url": "https://www.amazon.com.br/dp/6556405825",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 29.99,
+          "preco_atual": 26.16,
           "titulo": "Alexandre e César: As vidas comparadas dos maiores guerreiros da Antiguidade",
           "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
           "status": "sucesso",
@@ -116,7 +116,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -131,7 +131,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 14,
+          "erros_consecutivos": 15,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -144,7 +144,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 36,
+      "contador_falhas": 37,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
@@ -154,7 +154,7 @@
           "amazon": 78.99
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -180,7 +180,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +195,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +210,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,7 +223,7 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
         "menor_preco_geral": 139.85,
         "plataforma_vencedora": "amazon",
@@ -233,7 +233,7 @@
           "amazon": 139.85
         },
         "mediana_amazon_referencia": 139.85,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -259,7 +259,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -274,7 +274,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,7 +287,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 72,
+      "contador_falhas": 73,
       "metricas_atuais": {
         "menor_preco_geral": 43.82,
         "plataforma_vencedora": "amazon",
@@ -297,7 +297,7 @@
           "amazon": 43.82
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -323,7 +323,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 3,
+          "erros_consecutivos": 4,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +338,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,7 +351,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 7,
+      "contador_falhas": 8,
       "metricas_atuais": {
         "menor_preco_geral": 47.05,
         "plataforma_vencedora": "amazon",
@@ -361,7 +361,7 @@
           "amazon": 47.05
         },
         "mediana_amazon_referencia": 47.05,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -387,7 +387,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -402,7 +402,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
         "menor_preco_geral": 78.37,
         "plataforma_vencedora": "amazon",
@@ -412,7 +412,7 @@
           "amazon": 78.37
         },
         "mediana_amazon_referencia": 78.37,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -438,7 +438,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 5,
+          "erros_consecutivos": 6,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -453,7 +453,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -466,7 +466,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -476,7 +476,7 @@
           "amazon": 36.4
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -502,7 +502,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -517,7 +517,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -532,7 +532,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 19,
+      "contador_falhas": 20,
       "metricas_atuais": {
         "menor_preco_geral": 76.07,
         "plataforma_vencedora": "amazon",
@@ -542,7 +542,7 @@
           "amazon": 76.07
         },
         "mediana_amazon_referencia": 76.07,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -568,7 +568,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -583,7 +583,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -598,18 +598,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 22,
+      "contador_falhas": 23,
       "metricas_atuais": {
         "menor_preco_geral": 48.54,
         "plataforma_vencedora": "amazon",
-        "media": 61.77,
-        "mediana": 61.77,
+        "media": 48.54,
+        "mediana": 48.54,
         "mediana_por_plataforma": {
-          "amazon": 48.54,
-          "mercado_livre": 75.0
+          "amazon": 48.54
         },
         "mediana_amazon_referencia": 48.54,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -630,57 +629,15 @@
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 75.0,
-          "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 75.0,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
-          "top_n_resultados": [
-            {
-              "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
-              "valor_sem_frete": 75.0,
-              "preco_total": 75.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/os-mitos-maias-matsumoto-mallory-editora-vozes-capa-dura/p/MLB66802032#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=6ae6e771-1116-4486-8e2e-a1abc6d21a7a&overlay_label_capability=not_apply&wid=MLB6587861830&sid=search"
-            },
-            {
-              "titulo": "Os mitos maias - Matsumoto, Mallory - Editora Vozes - Capa Dura",
-              "valor_sem_frete": 75.0,
-              "preco_total": 75.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/os-mitos-maias-matsumoto-mallory-editora-vozes-capa-dura/p/MLB66802032#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=6ae6e771-1116-4486-8e2e-a1abc6d21a7a&overlay_label_capability=not_apply&wid=MLB6587861830&sid=search"
-            },
-            {
-              "titulo": "Os mitos egípcios - Shaw, Garry J. - Editora Vozes - Capa Dura",
-              "valor_sem_frete": 75.0,
-              "preco_total": 75.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/os-mitos-egipcios-shaw-garry-j-editora-vozes-capa-dura/p/MLB22269057#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=6ae6e771-1116-4486-8e2e-a1abc6d21a7a&overlay_label_capability=not_apply&wid=MLB3832188755&sid=search"
-            },
-            {
-              "titulo": "Os mitos egípcios - Shaw, Garry J. - Editora Vozes - Capa Dura",
-              "valor_sem_frete": 75.0,
-              "preco_total": 75.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/os-mitos-egipcios-shaw-garry-j-editora-vozes-capa-dura/p/MLB22269057#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=6ae6e771-1116-4486-8e2e-a1abc6d21a7a&overlay_label_capability=not_apply&wid=MLB3832188755&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -692,7 +649,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -705,7 +662,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
         "menor_preco_geral": 48.15,
         "plataforma_vencedora": "amazon",
@@ -715,7 +672,7 @@
           "amazon": 48.15
         },
         "mediana_amazon_referencia": 48.15,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -741,7 +698,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 7,
+          "erros_consecutivos": 8,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -756,7 +713,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -771,7 +728,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 107,
+      "contador_falhas": 108,
       "metricas_atuais": {
         "menor_preco_geral": 145.18,
         "plataforma_vencedora": "amazon",
@@ -781,7 +738,7 @@
           "amazon": 145.18
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-21T15:05:19-03:00"
+        "mediana_amazon_referencia_em": "2026-12-21T22:41:38-03:00"
       },
       "links": [
         {
@@ -807,7 +764,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -822,7 +779,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
