@@ -1348,6 +1348,12 @@
         "preco": 139.85,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8501092215"
+      },
+      {
+        "timestamp": "2026-12-22T13:04:05-03:00",
+        "preco": 137.7,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8501092215"
       }
     ],
     "por_plataforma": {
@@ -1460,6 +1466,11 @@
         {
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 139.69,
+          "url": "https://www.amazon.com.br/dp/8501092215"
+        },
+        {
+          "timestamp": "2026-12-22T13:04:05-03:00",
+          "preco": 137.7,
           "url": "https://www.amazon.com.br/dp/8501092215"
         }
       ],
@@ -1623,6 +1634,11 @@
         {
           "timestamp": "2026-12-12T03:43:33-03:00",
           "preco": 139.69,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-22T13:04:05-03:00",
+          "preco": 137.7,
           "plataforma": "amazon"
         }
       ],
@@ -2102,6 +2118,12 @@
         "preco": 47.42,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-22T13:04:05-03:00",
+        "preco": 43.53,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -2174,6 +2196,11 @@
         {
           "timestamp": "2026-12-18T02:40:17-03:00",
           "preco": 46.91,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-22T13:04:05-03:00",
+          "preco": 43.53,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -2255,6 +2282,11 @@
         {
           "timestamp": "2026-12-18T02:40:17-03:00",
           "preco": 46.91,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-22T13:04:05-03:00",
+          "preco": 43.53,
           "plataforma": "amazon"
         }
       ],
