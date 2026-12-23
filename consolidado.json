@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-23T12:57:18-03:00",
+  "ultima_atualizacao": "2026-12-23T20:52:07-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 44,
+      "contador_falhas": 45,
       "metricas_atuais": {
         "menor_preco_geral": 62.45,
         "plataforma_vencedora": "amazon",
@@ -24,7 +24,7 @@
           "amazon": 62.45
         },
         "mediana_amazon_referencia": 62.45,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,7 +80,7 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
         "menor_preco_geral": 29.99,
         "plataforma_vencedora": "amazon",
@@ -90,7 +90,7 @@
           "amazon": 29.99
         },
         "mediana_amazon_referencia": 29.99,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -116,7 +116,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -131,7 +131,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 18,
+          "erros_consecutivos": 19,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -144,7 +144,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 40,
+      "contador_falhas": 41,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
@@ -154,7 +154,7 @@
           "amazon": 78.99
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -180,7 +180,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +195,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +210,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,17 +223,17 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
-        "menor_preco_geral": 137.7,
+        "menor_preco_geral": 119.9,
         "plataforma_vencedora": "amazon",
-        "media": 137.7,
-        "mediana": 137.7,
+        "media": 119.9,
+        "mediana": 119.9,
         "mediana_por_plataforma": {
-          "amazon": 137.7
+          "amazon": 119.9
         },
-        "mediana_amazon_referencia": 137.7,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia": 119.9,
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -241,7 +241,7 @@
           "url": "https://www.amazon.com.br/dp/8501092215",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 137.7,
+          "preco_atual": 119.9,
           "titulo": "Pompeia: A vida de uma cidade romana",
           "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
           "status": "sucesso",
@@ -259,7 +259,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -274,7 +274,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,7 +287,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 76,
+      "contador_falhas": 77,
       "metricas_atuais": {
         "menor_preco_geral": 43.82,
         "plataforma_vencedora": "amazon",
@@ -297,7 +297,7 @@
           "amazon": 43.82
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -323,7 +323,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 7,
+          "erros_consecutivos": 8,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +338,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,7 +351,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 11,
+      "contador_falhas": 12,
       "metricas_atuais": {
         "menor_preco_geral": 43.53,
         "plataforma_vencedora": "amazon",
@@ -361,7 +361,7 @@
           "amazon": 43.53
         },
         "mediana_amazon_referencia": 43.53,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -387,7 +387,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -402,18 +402,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
-        "menor_preco_geral": 42.0,
-        "plataforma_vencedora": "mercado_livre",
-        "media": 60.19,
-        "mediana": 60.19,
+        "menor_preco_geral": 78.37,
+        "plataforma_vencedora": "amazon",
+        "media": 78.37,
+        "mediana": 78.37,
         "mediana_por_plataforma": {
-          "amazon": 78.37,
-          "mercado_livre": 42.0
+          "amazon": 78.37
         },
         "mediana_amazon_referencia": 78.37,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -434,66 +433,15 @@
           "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 42.0,
-          "titulo": "Livro: Qu'est-ce Que La Philosophie Antique?  Pierre Hadot",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 42.0,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
-          "top_n_resultados": [
-            {
-              "titulo": "O que é a filosofia antiga? - Hadot, Pierre - Edições Loyola - Capa Mole",
-              "valor_sem_frete": 117.74,
-              "preco_total": 117.74,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-que-e-a-filosofia-antiga-hadot-pierre-edicoes-loyola-capa-mole/p/MLB19414915#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=779ff366-358b-460e-b6e9-801faf68eab4&overlay_label_capability=not_apply&wid=MLB7302185924&sid=search"
-            },
-            {
-              "titulo": "A filosofia como maneira de viver - Hadot, Pierre - Kírion - Capa Mole",
-              "valor_sem_frete": 61.0,
-              "preco_total": 61.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/a-filosofia-como-maneira-de-viver-hadot-pierre-kirion-capa-mole/p/MLB63582039#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=779ff366-358b-460e-b6e9-801faf68eab4&overlay_label_capability=not_apply&wid=&sid=search"
-            },
-            {
-              "titulo": "Filosofia Como Maneira De Viver - Pierre Hadot",
-              "valor_sem_frete": 150.0,
-              "preco_total": 150.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/filosofia-como-maneira-de-viver-pierre-hadot/up/MLBU6350206025#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=779ff366-358b-460e-b6e9-801faf68eab4&overlay_label_capability=not_apply&wid=MLB8183185876&sid=search"
-            },
-            {
-              "titulo": "O Que É A Filosofia Antiga? - Hadot, Pierre - Edições Loyola",
-              "valor_sem_frete": 80.0,
-              "preco_total": 80.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-que-e-a-filosofia-antiga-hadot-pierre-edicoes-loyola/up/MLBU6391910012#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=779ff366-358b-460e-b6e9-801faf68eab4&overlay_label_capability=not_apply&wid=MLB8171977466&sid=search"
-            },
-            {
-              "titulo": "Livro: Qu'est-ce Que La Philosophie Antique?  Pierre Hadot",
-              "valor_sem_frete": 42.0,
-              "preco_total": 42.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/livro-quest-ce-que-la-philosophie-antique-pierre-hadot/up/MLBU1718299933#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=779ff366-358b-460e-b6e9-801faf68eab4&overlay_label_capability=not_apply&wid=MLB2611105018&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -505,7 +453,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -518,7 +466,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -528,7 +476,7 @@
           "amazon": 36.4
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -554,7 +502,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -569,7 +517,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -584,18 +532,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 23,
+      "contador_falhas": 24,
       "metricas_atuais": {
-        "menor_preco_geral": 45.88,
-        "plataforma_vencedora": "mercado_livre",
-        "media": 60.97,
-        "mediana": 60.97,
+        "menor_preco_geral": 76.07,
+        "plataforma_vencedora": "amazon",
+        "media": 76.07,
+        "mediana": 76.07,
         "mediana_por_plataforma": {
-          "amazon": 76.07,
-          "mercado_livre": 45.88
+          "amazon": 76.07
         },
         "mediana_amazon_referencia": 76.07,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -616,66 +563,15 @@
           "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 45.88,
-          "titulo": "Piratas No Brasil - Jean Marcel Carval",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 45.88,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
-          "top_n_resultados": [
-            {
-              "titulo": "Piratas no Brasil - França, Jean Marcel Carvalho - Globo Livros - Capa Mole",
-              "valor_sem_frete": 76.07,
-              "preco_total": 76.07,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-livros-capa-mole/p/MLB19190673#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=28dc8340-5ac1-4c62-947c-e72bd1a52ca2&overlay_label_capability=not_apply&wid=MLB2742009113&sid=search"
-            },
-            {
-              "titulo": "Piratas No Brasil - Jean Marcel Carval",
-              "valor_sem_frete": 45.88,
-              "preco_total": 45.88,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-jean-marcel-carval/up/MLBU6416049731#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=28dc8340-5ac1-4c62-947c-e72bd1a52ca2&overlay_label_capability=not_apply&wid=MLB8218055160&sid=search"
-            },
-            {
-              "titulo": "Livro Piratas No Brasil - Jean Marcel Carval",
-              "valor_sem_frete": 77.88,
-              "preco_total": 77.88,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-carval/up/MLBU5270886621#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=28dc8340-5ac1-4c62-947c-e72bd1a52ca2&overlay_label_capability=not_apply&wid=MLB5292290037&sid=search"
-            },
-            {
-              "titulo": "Livro Piratas No Brasil  - Jean Marcel  -semi Novo",
-              "valor_sem_frete": 51.51,
-              "preco_total": 51.51,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-semi-novo/up/MLBU1101440834#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=28dc8340-5ac1-4c62-947c-e72bd1a52ca2&overlay_label_capability=not_apply&wid=MLB2042419247&sid=search"
-            },
-            {
-              "titulo": "Franceses no Brasil: cartas e relatos, 1817-1828 - Chão Editora - Capa Mole",
-              "valor_sem_frete": 53.6,
-              "preco_total": 53.6,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/franceses-no-brasil-cartas-e-relatos-1817-1828-chao-editora-capa-mole/p/MLB19405812#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=28dc8340-5ac1-4c62-947c-e72bd1a52ca2&overlay_label_capability=not_apply&wid=MLB4854697396&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -687,7 +583,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -702,7 +598,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 26,
+      "contador_falhas": 27,
       "metricas_atuais": {
         "menor_preco_geral": 48.54,
         "plataforma_vencedora": "amazon",
@@ -712,7 +608,7 @@
           "amazon": 48.54
         },
         "mediana_amazon_referencia": 48.54,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -738,7 +634,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 4,
+          "erros_consecutivos": 5,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -753,7 +649,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -766,7 +662,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
         "menor_preco_geral": 48.15,
         "plataforma_vencedora": "amazon",
@@ -776,7 +672,7 @@
           "amazon": 48.15
         },
         "mediana_amazon_referencia": 48.15,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -802,7 +698,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 11,
+          "erros_consecutivos": 12,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -817,7 +713,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -832,7 +728,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 111,
+      "contador_falhas": 112,
       "metricas_atuais": {
         "menor_preco_geral": 145.18,
         "plataforma_vencedora": "amazon",
@@ -842,7 +738,7 @@
           "amazon": 145.18
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-23T12:57:18-03:00"
+        "mediana_amazon_referencia_em": "2026-12-23T20:52:07-03:00"
       },
       "links": [
         {
@@ -868,7 +764,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -883,7 +779,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
