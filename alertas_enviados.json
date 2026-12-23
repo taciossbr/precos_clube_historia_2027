@@ -2,9 +2,6 @@
   "roma-greg-woolf": {
     "coletas_validas": [
       {
-        "preco": 46.26
-      },
-      {
         "preco": 56.0
       },
       {
@@ -279,6 +276,9 @@
       },
       {
         "preco": 62.98
+      },
+      {
+        "preco": 62.45
       },
       {
         "preco": 62.45
@@ -309,9 +309,6 @@
   "alexandre-e-cesar-plutarco": {
     "coletas_validas": [
       {
-        "preco": 34.9
-      },
-      {
         "preco": 44.1
       },
       {
@@ -604,6 +601,9 @@
       },
       {
         "preco": 26.16
+      },
+      {
+        "preco": 29.99
       },
       {
         "preco": 29.99
@@ -615,9 +615,6 @@
   "o-jesus-historico-david-flusser": {
     "coletas_validas": [
       {
-        "preco": 97.0
-      },
-      {
         "preco": 78.99
       },
       {
@@ -850,6 +847,9 @@
       },
       {
         "preco": 97.0
+      },
+      {
+        "preco": 78.99
       },
       {
         "preco": 78.99
@@ -919,9 +919,6 @@
   },
   "pompeia-mary-beard": {
     "coletas_validas": [
-      {
-        "preco": 148.72
-      },
       {
         "preco": 118.36
       },
@@ -1218,6 +1215,9 @@
       },
       {
         "preco": 137.7
+      },
+      {
+        "preco": 137.7
       }
     ],
     "alvo_real": "alvo_real:74.00",
@@ -1227,9 +1227,6 @@
   "teogonia-hesiodo": {
     "coletas_validas": [
       {
-        "preco": 58.9
-      },
-      {
         "preco": 34.0
       },
       {
@@ -1507,6 +1504,9 @@
       },
       {
         "preco": 45.0
+      },
+      {
+        "preco": 43.82
       },
       {
         "preco": 43.82
@@ -1530,9 +1530,6 @@
   },
   "os-trabalhos-e-os-dias-hesiodo": {
     "coletas_validas": [
-      {
-        "preco": 49.9
-      },
       {
         "preco": 49.9
       },
@@ -1829,18 +1826,15 @@
       },
       {
         "preco": 44.8
+      },
+      {
+        "preco": 43.53
       }
     ],
     "novo_menor": "novo_menor:29.31"
   },
   "o-que-e-a-filosofia-antiga-hadot": {
     "coletas_validas": [
-      {
-        "preco": 76.28
-      },
-      {
-        "preco": 98.5
-      },
       {
         "preco": 76.28
       },
@@ -2134,17 +2128,20 @@
       },
       {
         "preco": 78.37
+      },
+      {
+        "preco": 78.37
+      },
+      {
+        "preco": 42.0
       }
     ],
-    "abaixo_mediana": "abaixo_mediana:61.35",
+    "abaixo_mediana": "abaixo_mediana:42.00",
     "novo_menor": "novo_menor:42.00"
   },
   "o-anticristo-biografia-almond": {
     "coletas_validas": [
       {
-        "preco": 71.5
-      },
-      {
         "preco": 36.4
       },
       {
@@ -2413,6 +2410,9 @@
       },
       {
         "preco": 282.5
+      },
+      {
+        "preco": 36.4
       },
       {
         "preco": 36.4
@@ -2446,12 +2446,6 @@
   },
   "piratas-no-brasil-carvalho": {
     "coletas_validas": [
-      {
-        "preco": 35.89
-      },
-      {
-        "preco": 61.75
-      },
       {
         "preco": 35.89
       },
@@ -2745,16 +2739,19 @@
       },
       {
         "preco": 76.07
+      },
+      {
+        "preco": 76.07
+      },
+      {
+        "preco": 45.88
       }
     ],
-    "abaixo_mediana": "abaixo_mediana:51.51",
+    "abaixo_mediana": "abaixo_mediana:45.88",
     "novo_menor": "novo_menor:26.00"
   },
   "os-mitos-maias-vozes": {
     "coletas_validas": [
-      {
-        "preco": 44.82
-      },
       {
         "preco": 70.9
       },
@@ -3051,6 +3048,9 @@
       },
       {
         "preco": 48.54
+      },
+      {
+        "preco": 48.54
       }
     ],
     "abaixo_mediana": "abaixo_mediana:22.90",
@@ -3058,9 +3058,6 @@
   },
   "o-quinto-sol-camilla-townsend": {
     "coletas_validas": [
-      {
-        "preco": 50.7
-      },
       {
         "preco": 79.75
       },
@@ -3357,15 +3354,15 @@
       },
       {
         "preco": 48.15
+      },
+      {
+        "preco": 48.15
       }
     ],
     "novo_menor": "novo_menor:48.06"
   },
   "o-coracao-do-mundo-peter-frankopan": {
     "coletas_validas": [
-      {
-        "preco": 111.0
-      },
       {
         "preco": 115.02
       },
@@ -3635,6 +3632,9 @@
       },
       {
         "preco": 152.72
+      },
+      {
+        "preco": 145.18
       },
       {
         "preco": 145.18
