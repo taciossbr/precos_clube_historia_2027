@@ -2178,6 +2178,12 @@
         "preco": 43.53,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-24T20:40:24-03:00",
+        "preco": 44.8,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -2265,6 +2271,11 @@
         {
           "timestamp": "2026-12-23T12:57:18-03:00",
           "preco": 43.53,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-24T20:40:24-03:00",
+          "preco": 44.8,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -2361,6 +2372,11 @@
         {
           "timestamp": "2026-12-23T12:57:18-03:00",
           "preco": 43.53,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-24T20:40:24-03:00",
+          "preco": 44.8,
           "plataforma": "amazon"
         }
       ],
