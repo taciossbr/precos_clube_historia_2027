@@ -4122,6 +4122,11 @@
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 152.72,
           "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan"
+        },
+        {
+          "timestamp": "2026-12-24T03:26:32-03:00",
+          "preco": 190.9,
+          "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan"
         }
       ]
     },
@@ -4224,6 +4229,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 152.72,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-24T03:26:32-03:00",
+          "preco": 190.9,
           "plataforma": "mercado_livre"
         }
       ]
