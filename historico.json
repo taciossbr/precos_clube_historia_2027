@@ -1548,6 +1548,11 @@
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 149.62,
           "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
+        },
+        {
+          "timestamp": "2026-12-24T12:52:26-03:00",
+          "preco": 157.19,
+          "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
         }
       ]
     },
@@ -1720,6 +1725,11 @@
         {
           "timestamp": "2026-12-16T22:02:10-03:00",
           "preco": 149.62,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-24T12:52:26-03:00",
+          "preco": 157.19,
           "plataforma": "mercado_livre"
         }
       ]
