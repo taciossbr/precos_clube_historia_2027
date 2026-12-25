@@ -120,6 +120,12 @@
         "preco": 51.0,
         "plataforma": "estante_virtual",
         "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Roma%3A%20A%20Hist%C3%B3ria%20de%20um%20Imp%C3%A9rio&searchField=titulo-autor&sort=lowest-first"
+      },
+      {
+        "timestamp": "2026-12-25T12:55:09-03:00",
+        "preco": 62.45,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8531613930"
       }
     ],
     "por_plataforma": {
@@ -3608,6 +3614,12 @@
         "preco": 48.54,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+      },
+      {
+        "timestamp": "2026-12-25T12:55:09-03:00",
+        "preco": 53.48,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0GH289VSL"
       }
     ],
     "por_plataforma": {
@@ -3640,6 +3652,11 @@
         {
           "timestamp": "2026-12-19T11:24:24-03:00",
           "preco": 48.54,
+          "url": "https://www.amazon.com.br/dp/B0GH289VSL"
+        },
+        {
+          "timestamp": "2026-12-25T12:55:09-03:00",
+          "preco": 53.48,
           "url": "https://www.amazon.com.br/dp/B0GH289VSL"
         }
       ],
@@ -3708,6 +3725,11 @@
         {
           "timestamp": "2026-12-19T11:24:24-03:00",
           "preco": 48.54,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-25T12:55:09-03:00",
+          "preco": 53.48,
           "plataforma": "amazon"
         }
       ],
