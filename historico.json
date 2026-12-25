@@ -114,6 +114,12 @@
         "preco": 62.98,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8531613930"
+      },
+      {
+        "timestamp": "2026-12-25T03:28:03-03:00",
+        "preco": 51.0,
+        "plataforma": "estante_virtual",
+        "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Roma%3A%20A%20Hist%C3%B3ria%20de%20um%20Imp%C3%A9rio&searchField=titulo-autor&sort=lowest-first"
       }
     ],
     "por_plataforma": {
@@ -3664,6 +3670,11 @@
           "timestamp": "2026-12-19T11:24:24-03:00",
           "preco": 75.0,
           "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
+        },
+        {
+          "timestamp": "2026-12-25T03:28:03-03:00",
+          "preco": 55.25,
+          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes"
         }
       ]
     },
@@ -3726,6 +3737,11 @@
         {
           "timestamp": "2026-12-19T11:24:24-03:00",
           "preco": 75.0,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-25T03:28:03-03:00",
+          "preco": 55.25,
           "plataforma": "mercado_livre"
         }
       ]
