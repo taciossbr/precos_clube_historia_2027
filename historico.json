@@ -2202,6 +2202,12 @@
         "preco": 40.2,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/os-trabalhos-e-os-dias-%E2%80%94-hes%C3%ADodo-hedra"
+      },
+      {
+        "timestamp": "2026-12-26T03:15:19-03:00",
+        "preco": 44.8,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
