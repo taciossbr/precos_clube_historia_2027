@@ -126,6 +126,12 @@
         "preco": 62.45,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8531613930"
+      },
+      {
+        "timestamp": "2026-12-27T12:34:55-03:00",
+        "preco": 60.49,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8531613930"
       }
     ],
     "por_plataforma": {
@@ -148,6 +154,11 @@
         {
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 62.98,
+          "url": "https://www.amazon.com.br/dp/8531613930"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 60.49,
           "url": "https://www.amazon.com.br/dp/8531613930"
         }
       ],
@@ -206,6 +217,11 @@
         {
           "timestamp": "2026-12-04T18:38:02-03:00",
           "preco": 62.98,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 60.49,
           "plataforma": "amazon"
         }
       ],
@@ -1565,6 +1581,11 @@
           "timestamp": "2026-12-24T12:52:26-03:00",
           "preco": 157.19,
           "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 159.9,
+          "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard"
         }
       ]
     },
@@ -1742,6 +1763,11 @@
         {
           "timestamp": "2026-12-24T12:52:26-03:00",
           "preco": 157.19,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 159.9,
           "plataforma": "mercado_livre"
         }
       ]
@@ -2628,6 +2654,12 @@
         "preco": 78.37,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8515017857"
+      },
+      {
+        "timestamp": "2026-12-27T12:34:55-03:00",
+        "preco": 108.0,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8515017857"
       }
     ],
     "por_plataforma": {
@@ -2700,6 +2732,11 @@
         {
           "timestamp": "2026-12-15T07:59:34-03:00",
           "preco": 78.37,
+          "url": "https://www.amazon.com.br/dp/8515017857"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 108.0,
           "url": "https://www.amazon.com.br/dp/8515017857"
         }
       ],
@@ -2838,6 +2875,11 @@
         {
           "timestamp": "2026-12-15T07:59:34-03:00",
           "preco": 78.37,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-27T12:34:55-03:00",
+          "preco": 108.0,
           "plataforma": "amazon"
         }
       ],

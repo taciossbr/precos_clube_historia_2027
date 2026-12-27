@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-27T03:03:53-03:00",
+  "ultima_atualizacao": "2026-12-27T12:34:55-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,17 +14,17 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 55,
+      "contador_falhas": 56,
       "metricas_atuais": {
-        "menor_preco_geral": 62.45,
+        "menor_preco_geral": 60.49,
         "plataforma_vencedora": "amazon",
-        "media": 62.45,
-        "mediana": 62.45,
+        "media": 60.49,
+        "mediana": 60.49,
         "mediana_por_plataforma": {
-          "amazon": 62.45
+          "amazon": 60.49
         },
-        "mediana_amazon_referencia": 62.45,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia": 60.49,
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -32,7 +32,7 @@
           "url": "https://www.amazon.com.br/dp/8531613930",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 62.45,
+          "preco_atual": 60.49,
           "titulo": "Roma: A história de um império",
           "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
           "status": "sucesso",
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,7 +80,7 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
         "menor_preco_geral": 29.99,
         "plataforma_vencedora": "amazon",
@@ -90,7 +90,7 @@
           "amazon": 29.99
         },
         "mediana_amazon_referencia": 29.99,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -116,7 +116,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -131,7 +131,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 29,
+          "erros_consecutivos": 30,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -144,7 +144,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 51,
+      "contador_falhas": 52,
       "metricas_atuais": {
         "menor_preco_geral": 78.99,
         "plataforma_vencedora": "amazon",
@@ -154,7 +154,7 @@
           "amazon": 78.99
         },
         "mediana_amazon_referencia": 78.99,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -180,7 +180,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +195,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +210,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,17 +223,18 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
         "menor_preco_geral": 119.9,
         "plataforma_vencedora": "amazon",
-        "media": 119.9,
-        "mediana": 119.9,
+        "media": 139.9,
+        "mediana": 139.9,
         "mediana_por_plataforma": {
-          "amazon": 119.9
+          "amazon": 119.9,
+          "mercado_livre": 159.9
         },
         "mediana_amazon_referencia": 119.9,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -254,15 +255,66 @@
           "url": "https://lista.mercadolivre.com.br/pompeia%3A-a-vida-de-uma-cidade-romana-%E2%80%94-mary-beard",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
+          "preco_atual": 159.9,
+          "titulo": "Pompeia: a vida de uma cidade romana - Beard, Mary - Grupo Editorial Record - Capa Mole",
+          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
+          "status": "sucesso",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "erros_consecutivos": 0,
+          "erro": null,
+          "extras": {
+            "valor_sem_frete": 159.9,
+            "frete_aplicado": 0.0,
+            "frete_presumido": true
+          },
           "top_n": 5,
-          "top_n_resultados": []
+          "top_n_resultados": [
+            {
+              "titulo": "Pompeia: a vida de uma cidade romana - Beard, Mary - Grupo Editorial Record - Capa Mole",
+              "valor_sem_frete": 159.9,
+              "preco_total": 159.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": true,
+              "url": "https://www.mercadolivre.com.br/pompeia-a-vida-de-uma-cidade-romana-beard-mary-grupo-editorial-record-capa-mole/p/MLB19191387#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=d8bed7b2-33a7-4e64-986f-f8b406b1765f&overlay_label_capability=not_apply&wid=MLB4159068687&sid=search"
+            },
+            {
+              "titulo": "Pompeia: a vida de uma cidade romana - Beard, Mary - Grupo Editorial Record - Capa Mole",
+              "valor_sem_frete": 159.9,
+              "preco_total": 159.9,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/pompeia-a-vida-de-uma-cidade-romana-beard-mary-grupo-editorial-record-capa-mole/p/MLB19191387#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=d8bed7b2-33a7-4e64-986f-f8b406b1765f&overlay_label_capability=not_apply&wid=MLB4159068687&sid=search"
+            },
+            {
+              "titulo": "Pompeia A Vida De Uma Cidade Romana - Beard, Mary - Grupo Ed",
+              "valor_sem_frete": 484.75,
+              "preco_total": 484.75,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/pompeia-a-vida-de-uma-cidade-romana-beard-mary-grupo-ed/up/MLBU6509328450#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=d8bed7b2-33a7-4e64-986f-f8b406b1765f&overlay_label_capability=not_apply&wid=MLB5771525283&sid=search"
+            },
+            {
+              "titulo": "Pompeia A Vida De Uma Cidade Romana - Beard, Mary - Grupo Ed",
+              "valor_sem_frete": 484.75,
+              "preco_total": 484.75,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/pompeia-a-vida-de-uma-cidade-romana-beard-mary-grupo-ed/up/MLBU6509328450#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=d8bed7b2-33a7-4e64-986f-f8b406b1765f&overlay_label_capability=not_apply&wid=MLB5771525283&sid=search"
+            },
+            {
+              "titulo": "Pompeia A Vida De Uma Cidade Romana - Beard, Mary - Grupo Ed",
+              "valor_sem_frete": 484.75,
+              "preco_total": 484.75,
+              "frete_aplicado": 0.0,
+              "frete_presumido": true,
+              "escolhido": false,
+              "url": "https://www.mercadolivre.com.br/pompeia-a-vida-de-uma-cidade-romana-beard-mary-grupo-ed/up/MLBU6443050971#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=3&type=product&tracking_id=d8bed7b2-33a7-4e64-986f-f8b406b1765f&overlay_label_capability=not_apply&wid=MLB8233498090&sid=search"
+            }
+          ]
         },
         {
           "plataforma": "estante_virtual",
@@ -274,7 +326,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,7 +339,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 87,
+      "contador_falhas": 88,
       "metricas_atuais": {
         "menor_preco_geral": 43.82,
         "plataforma_vencedora": "amazon",
@@ -297,7 +349,7 @@
           "amazon": 43.82
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -323,7 +375,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 18,
+          "erros_consecutivos": 19,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +390,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,7 +403,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 4,
+      "contador_falhas": 5,
       "metricas_atuais": {
         "menor_preco_geral": 44.8,
         "plataforma_vencedora": "amazon",
@@ -361,7 +413,7 @@
           "amazon": 44.8
         },
         "mediana_amazon_referencia": 44.8,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -387,7 +439,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 4,
+          "erros_consecutivos": 5,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -402,17 +454,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
-        "menor_preco_geral": 78.37,
+        "menor_preco_geral": 108.0,
         "plataforma_vencedora": "amazon",
-        "media": 78.37,
-        "mediana": 78.37,
+        "media": 108.0,
+        "mediana": 108.0,
         "mediana_por_plataforma": {
-          "amazon": 78.37
+          "amazon": 108.0
         },
-        "mediana_amazon_referencia": 78.37,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia": 108.0,
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -420,7 +472,7 @@
           "url": "https://www.amazon.com.br/dp/8515017857",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 78.37,
+          "preco_atual": 108.0,
           "titulo": "O que é a filosofia antiga?",
           "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
           "status": "sucesso",
@@ -438,7 +490,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 11,
+          "erros_consecutivos": 12,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -453,7 +505,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -466,7 +518,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -476,7 +528,7 @@
           "amazon": 36.4
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -502,7 +554,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -517,7 +569,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -532,7 +584,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 34,
+      "contador_falhas": 35,
       "metricas_atuais": {
         "menor_preco_geral": 76.07,
         "plataforma_vencedora": "amazon",
@@ -542,7 +594,7 @@
           "amazon": 76.07
         },
         "mediana_amazon_referencia": 76.07,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -568,7 +620,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 11,
+          "erros_consecutivos": 12,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -583,7 +635,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -598,7 +650,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 37,
+      "contador_falhas": 38,
       "metricas_atuais": {
         "menor_preco_geral": 53.48,
         "plataforma_vencedora": "amazon",
@@ -608,7 +660,7 @@
           "amazon": 53.48
         },
         "mediana_amazon_referencia": 53.48,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -634,7 +686,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 6,
+          "erros_consecutivos": 7,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -649,7 +701,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -662,18 +714,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
         "menor_preco_geral": 48.15,
         "plataforma_vencedora": "amazon",
-        "media": 54.99,
-        "mediana": 54.99,
+        "media": 48.15,
+        "mediana": 48.15,
         "mediana_por_plataforma": {
-          "amazon": 48.15,
-          "mercado_livre": 61.82
+          "amazon": 48.15
         },
         "mediana_amazon_referencia": 48.15,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -694,66 +745,15 @@
           "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 61.82,
-          "titulo": "O quinto sol - Townsend, Camila - Editora Vozes - Capa Mole",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 61.82,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
-          "top_n_resultados": [
-            {
-              "titulo": "O quinto sol - Townsend, Camila - Editora Vozes - Capa Mole",
-              "valor_sem_frete": 61.82,
-              "preco_total": 61.82,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/p/MLB72949199#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=b5a36cda-a1cf-4ece-9fc2-cdb81120a728&overlay_label_capability=not_apply&wid=MLB4868253685&sid=search"
-            },
-            {
-              "titulo": "O quinto sol - Townsend, Camila - Editora Vozes - Capa Mole",
-              "valor_sem_frete": 61.82,
-              "preco_total": 61.82,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/p/MLB72949199#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=1&type=product&tracking_id=b5a36cda-a1cf-4ece-9fc2-cdb81120a728&overlay_label_capability=not_apply&wid=MLB4868253685&sid=search"
-            },
-            {
-              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
-              "valor_sem_frete": 239.55,
-              "preco_total": 239.55,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU5734031223#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=b5a36cda-a1cf-4ece-9fc2-cdb81120a728&overlay_label_capability=not_apply&wid=MLB5500630829&sid=search"
-            },
-            {
-              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
-              "valor_sem_frete": 239.55,
-              "preco_total": 239.55,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU5734031223#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=2&type=product&tracking_id=b5a36cda-a1cf-4ece-9fc2-cdb81120a728&overlay_label_capability=not_apply&wid=MLB5500630829&sid=search"
-            },
-            {
-              "titulo": "O Quinto Sol - Townsend, Camila - Editora Vozes - Capa Mole",
-              "valor_sem_frete": 239.55,
-              "preco_total": 239.55,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-quinto-sol-townsend-camila-editora-vozes-capa-mole/up/MLBU6110492826#polycard_client=search-web-mobile&be_origin=backend&overlay_label=not_apply&search_layout=stack&position=3&type=product&tracking_id=b5a36cda-a1cf-4ece-9fc2-cdb81120a728&overlay_label_capability=not_apply&wid=MLB8075773536&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -765,7 +765,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -780,18 +780,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 122,
+      "contador_falhas": 123,
       "metricas_atuais": {
         "menor_preco_geral": 145.18,
         "plataforma_vencedora": "amazon",
-        "media": 168.04,
-        "mediana": 168.04,
+        "media": 145.18,
+        "mediana": 145.18,
         "mediana_por_plataforma": {
-          "amazon": 145.18,
-          "mercado_livre": 190.9
+          "amazon": 145.18
         },
         "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-27T03:03:53-03:00"
+        "mediana_amazon_referencia_em": "2026-12-27T12:34:55-03:00"
       },
       "links": [
         {
@@ -812,48 +811,15 @@
           "url": "https://lista.mercadolivre.com.br/o-cora%C3%A7%C3%A3o-do-mundo-%E2%80%94-peter-frankopan",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 190.9,
-          "titulo": "O coração do mundo - Frankopan, Peter - Crítica - Capa Mole",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 190.9,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
-          "top_n_resultados": [
-            {
-              "titulo": "O coração do mundo - Frankopan, Peter - Crítica - Capa Mole",
-              "valor_sem_frete": 190.9,
-              "preco_total": 190.9,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/o-coracao-do-mundo-frankopan-peter-critica-capa-mole/p/MLB21578983#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=dc6639b0-98fa-40c2-82a2-e5c43fc810de&overlay_label_capability=not_apply&wid=MLB5257205283&sid=search"
-            },
-            {
-              "titulo": "O Coração Do Mundo - Frankopan, Peter - Crítica - Capa Mole",
-              "valor_sem_frete": 466.8,
-              "preco_total": 466.8,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-coracao-do-mundo-frankopan-peter-critica-capa-mole/up/MLBU6528174330#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=dc6639b0-98fa-40c2-82a2-e5c43fc810de&overlay_label_capability=not_apply&wid=MLB8241471446&sid=search"
-            },
-            {
-              "titulo": "O Coração Do Mundo - Frankopan, Peter - Crítica - Capa Mole",
-              "valor_sem_frete": 466.8,
-              "preco_total": 466.8,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/o-coracao-do-mundo-frankopan-peter-critica-capa-mole/up/MLBU6371883901#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=dc6639b0-98fa-40c2-82a2-e5c43fc810de&overlay_label_capability=not_apply&wid=MLB8195028482&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -865,7 +831,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
