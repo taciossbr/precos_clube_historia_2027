@@ -3260,6 +3260,12 @@
         "preco": 45.88,
         "plataforma": "mercado_livre",
         "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho"
+      },
+      {
+        "timestamp": "2026-12-28T16:19:04-03:00",
+        "preco": 76.07,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8525058270"
       }
     ],
     "por_plataforma": {
