@@ -2234,6 +2234,12 @@
         "preco": 44.8,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2026-12-28T03:58:56-03:00",
+        "preco": 43.53,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -2326,6 +2332,11 @@
         {
           "timestamp": "2026-12-24T20:40:24-03:00",
           "preco": 44.8,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2026-12-28T03:58:56-03:00",
+          "preco": 43.53,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -2432,6 +2443,11 @@
         {
           "timestamp": "2026-12-24T20:40:24-03:00",
           "preco": 44.8,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2026-12-28T03:58:56-03:00",
+          "preco": 43.53,
           "plataforma": "amazon"
         }
       ],
@@ -3238,6 +3254,12 @@
         "preco": 76.07,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8525058270"
+      },
+      {
+        "timestamp": "2026-12-28T03:58:56-03:00",
+        "preco": 45.88,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho"
       }
     ],
     "por_plataforma": {
