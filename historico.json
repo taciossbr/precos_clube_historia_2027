@@ -4066,6 +4066,11 @@
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 61.98,
           "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend"
+        },
+        {
+          "timestamp": "2026-12-29T21:55:19-03:00",
+          "preco": 61.01,
+          "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend"
         }
       ]
     },
@@ -4108,6 +4113,11 @@
         {
           "timestamp": "2026-12-19T02:29:13-03:00",
           "preco": 61.98,
+          "plataforma": "mercado_livre"
+        },
+        {
+          "timestamp": "2026-12-29T21:55:19-03:00",
+          "preco": 61.01,
           "plataforma": "mercado_livre"
         }
       ]
