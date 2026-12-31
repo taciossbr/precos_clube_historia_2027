@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-30T13:22:43-03:00",
+  "ultima_atualizacao": "2026-12-30T21:37:16-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
     "produtos_com_preco": 12,
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 63,
+      "contador_falhas": 64,
       "metricas_atuais": {
         "menor_preco_geral": 60.49,
         "plataforma_vencedora": "amazon",
@@ -24,7 +24,7 @@
           "amazon": 60.49
         },
         "mediana_amazon_referencia": 60.49,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 29,
+          "erros_consecutivos": 30,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 14,
+          "erros_consecutivos": 15,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,7 +80,7 @@
       "alvo_real": 29,
       "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
         "menor_preco_geral": 29.99,
         "plataforma_vencedora": "amazon",
@@ -90,7 +90,7 @@
           "amazon": 29.99
         },
         "mediana_amazon_referencia": 29.99,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -116,7 +116,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 29,
+          "erros_consecutivos": 30,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -131,7 +131,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 37,
+          "erros_consecutivos": 38,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -144,17 +144,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
       "comentario": "",
-      "contador_falhas": 59,
+      "contador_falhas": 60,
       "metricas_atuais": {
-        "menor_preco_geral": 80.39,
+        "menor_preco_geral": 84.62,
         "plataforma_vencedora": "amazon",
-        "media": 80.39,
-        "mediana": 80.39,
+        "media": 84.62,
+        "mediana": 84.62,
         "mediana_por_plataforma": {
-          "amazon": 80.39
+          "amazon": 84.62
         },
-        "mediana_amazon_referencia": 80.39,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia": 84.62,
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -162,7 +162,7 @@
           "url": "https://www.amazon.com.br/dp/8527302829",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 80.39,
+          "preco_atual": 84.62,
           "titulo": "Jesus",
           "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
           "status": "sucesso",
@@ -180,7 +180,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 29,
+          "erros_consecutivos": 30,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +195,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +210,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -223,7 +223,7 @@
       "alvo_real": 90,
       "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
         "menor_preco_geral": 119.9,
         "plataforma_vencedora": "amazon",
@@ -233,7 +233,7 @@
           "amazon": 119.9
         },
         "mediana_amazon_referencia": 119.9,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -259,7 +259,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 7,
+          "erros_consecutivos": 8,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -274,7 +274,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -287,7 +287,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 95,
+      "contador_falhas": 96,
       "metricas_atuais": {
         "menor_preco_geral": 43.82,
         "plataforma_vencedora": "amazon",
@@ -297,7 +297,7 @@
           "amazon": 43.82
         },
         "mediana_amazon_referencia": 43.82,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -323,7 +323,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 26,
+          "erros_consecutivos": 27,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +338,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -351,17 +351,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 12,
+      "contador_falhas": 13,
       "metricas_atuais": {
-        "menor_preco_geral": 37.92,
+        "menor_preco_geral": 46.86,
         "plataforma_vencedora": "amazon",
-        "media": 37.92,
-        "mediana": 37.92,
+        "media": 46.86,
+        "mediana": 46.86,
         "mediana_por_plataforma": {
-          "amazon": 37.92
+          "amazon": 46.86
         },
-        "mediana_amazon_referencia": 37.92,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia": 46.86,
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -369,7 +369,7 @@
           "url": "https://www.amazon.com.br/dp/6589705577",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 37.92,
+          "preco_atual": 46.86,
           "titulo": "Trabalhos e dias",
           "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
           "status": "sucesso",
@@ -387,7 +387,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 12,
+          "erros_consecutivos": 13,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -402,7 +402,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
         "menor_preco_geral": 110.0,
         "plataforma_vencedora": "amazon",
@@ -412,7 +412,7 @@
           "amazon": 110.0
         },
         "mediana_amazon_referencia": 110.0,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -438,7 +438,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 19,
+          "erros_consecutivos": 20,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -453,7 +453,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -466,7 +466,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
         "menor_preco_geral": 36.4,
         "plataforma_vencedora": "amazon",
@@ -476,7 +476,7 @@
           "amazon": 36.4
         },
         "mediana_amazon_referencia": 36.4,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -502,7 +502,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 29,
+          "erros_consecutivos": 30,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -517,7 +517,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -532,18 +532,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
       "comentario": "",
-      "contador_falhas": 42,
+      "contador_falhas": 43,
       "metricas_atuais": {
-        "menor_preco_geral": 45.88,
-        "plataforma_vencedora": "mercado_livre",
-        "media": 60.97,
-        "mediana": 60.97,
+        "menor_preco_geral": 76.07,
+        "plataforma_vencedora": "amazon",
+        "media": 76.07,
+        "mediana": 76.07,
         "mediana_por_plataforma": {
-          "amazon": 76.07,
-          "mercado_livre": 45.88
+          "amazon": 76.07
         },
         "mediana_amazon_referencia": 76.07,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -564,66 +563,15 @@
           "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho",
           "pesquisa": true,
           "comentario": "",
-          "preco_atual": 45.88,
-          "titulo": "Piratas No Brasil - Jean Marcel Carval",
-          "capa_url": "https://http2.mlstatic.com/frontend-assets/homes-palpatine/logo_homecom_v2.png",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null,
-          "extras": {
-            "valor_sem_frete": 45.88,
-            "frete_aplicado": 0.0,
-            "frete_presumido": true
-          },
+          "erros_consecutivos": 1,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
-          "top_n_resultados": [
-            {
-              "titulo": "Piratas No Brasil - França, Jean Marcel Carvalho - Globo Liv",
-              "valor_sem_frete": 330.0,
-              "preco_total": 330.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-liv/up/MLBU6553905374#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=product&tracking_id=5aa4f21e-0aae-4f7e-a67a-480bb9fe1b96&overlay_label_capability=not_apply&wid=MLB5791437993&sid=search"
-            },
-            {
-              "titulo": "Piratas No Brasil - França, Jean Marcel Carvalho - Globo Liv",
-              "valor_sem_frete": 330.0,
-              "preco_total": 330.0,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-franca-jean-marcel-carvalho-globo-liv/up/MLBU6443289839#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=product&tracking_id=5aa4f21e-0aae-4f7e-a67a-480bb9fe1b96&overlay_label_capability=not_apply&wid=MLB8233627616&sid=search"
-            },
-            {
-              "titulo": "Piratas No Brasil - Jean Marcel Carval",
-              "valor_sem_frete": 45.88,
-              "preco_total": 45.88,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": true,
-              "url": "https://www.mercadolivre.com.br/piratas-no-brasil-jean-marcel-carval/up/MLBU6416049731#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=product&tracking_id=5aa4f21e-0aae-4f7e-a67a-480bb9fe1b96&overlay_label_capability=not_apply&wid=MLB8218055160&sid=search"
-            },
-            {
-              "titulo": "Livro Piratas No Brasil - Jean Marcel Carval",
-              "valor_sem_frete": 77.88,
-              "preco_total": 77.88,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-carval/up/MLBU5270886621#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=4&type=product&tracking_id=5aa4f21e-0aae-4f7e-a67a-480bb9fe1b96&overlay_label_capability=not_apply&wid=MLB5292290037&sid=search"
-            },
-            {
-              "titulo": "Livro Piratas No Brasil  - Jean Marcel  -semi Novo",
-              "valor_sem_frete": 51.51,
-              "preco_total": 51.51,
-              "frete_aplicado": 0.0,
-              "frete_presumido": true,
-              "escolhido": false,
-              "url": "https://www.mercadolivre.com.br/livro-piratas-no-brasil-jean-marcel-semi-novo/up/MLBU1101440834#polycard_client=search-desktop&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=5&type=product&tracking_id=5aa4f21e-0aae-4f7e-a67a-480bb9fe1b96&overlay_label_capability=not_apply&wid=MLB2042419247&sid=search"
-            }
-          ]
+          "top_n_resultados": []
         },
         {
           "plataforma": "estante_virtual",
@@ -635,7 +583,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -650,7 +598,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 45,
+      "contador_falhas": 46,
       "metricas_atuais": {
         "menor_preco_geral": 53.48,
         "plataforma_vencedora": "amazon",
@@ -660,7 +608,7 @@
           "amazon": 53.48
         },
         "mediana_amazon_referencia": 53.48,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -686,7 +634,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 14,
+          "erros_consecutivos": 15,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -701,7 +649,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -714,7 +662,7 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
         "menor_preco_geral": 60.61,
         "plataforma_vencedora": "amazon",
@@ -724,7 +672,7 @@
           "amazon": 60.61
         },
         "mediana_amazon_referencia": 60.61,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -750,7 +698,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -765,7 +713,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -780,17 +728,17 @@
       "alvo_real": null,
       "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
       "comentario": "",
-      "contador_falhas": 130,
+      "contador_falhas": 131,
       "metricas_atuais": {
-        "menor_preco_geral": 145.18,
+        "menor_preco_geral": 137.75,
         "plataforma_vencedora": "amazon",
-        "media": 145.18,
-        "mediana": 145.18,
+        "media": 137.75,
+        "mediana": 137.75,
         "mediana_por_plataforma": {
-          "amazon": 145.18
+          "amazon": 137.75
         },
-        "mediana_amazon_referencia": 145.18,
-        "mediana_amazon_referencia_em": "2026-12-30T13:22:43-03:00"
+        "mediana_amazon_referencia": 137.75,
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
       "links": [
         {
@@ -798,7 +746,7 @@
           "url": "https://www.amazon.com.br/dp/8542217497",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 145.18,
+          "preco_atual": 137.75,
           "titulo": "O coração do mundo: Uma nova história universal a partir da rota da seda: o encontro do oriente com o ocidente",
           "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
           "status": "sucesso",
@@ -816,7 +764,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -831,7 +779,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
