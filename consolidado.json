@@ -1,8 +1,8 @@
 {
-  "ultima_atualizacao": "2026-12-30T21:37:16-03:00",
+  "ultima_atualizacao": "2026-12-31T13:38:21-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
-    "produtos_com_preco": 12,
+    "produtos_com_preco": 1,
     "produtos_com_falha": 12
   },
   "produtos": [
@@ -14,7 +14,7 @@
       "alvo_real": 55,
       "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 64,
+      "contador_falhas": 65,
       "metricas_atuais": {
         "menor_preco_geral": 60.49,
         "plataforma_vencedora": "amazon",
@@ -24,7 +24,7 @@
           "amazon": 60.49
         },
         "mediana_amazon_referencia": 60.49,
-        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
+        "mediana_amazon_referencia_em": "2026-12-31T13:38:21-03:00"
       },
       "links": [
         {
@@ -50,7 +50,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 30,
+          "erros_consecutivos": 31,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +65,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 15,
+          "erros_consecutivos": 16,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -78,17 +78,15 @@
       "prioridade": 3,
       "porcentagem_alvo": 0.15,
       "alvo_real": 29,
-      "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 131,
+      "contador_falhas": 132,
       "metricas_atuais": {
-        "menor_preco_geral": 29.99,
-        "plataforma_vencedora": "amazon",
-        "media": 29.99,
-        "mediana": 29.99,
-        "mediana_por_plataforma": {
-          "amazon": 29.99
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 29.99,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -98,13 +96,13 @@
           "url": "https://www.amazon.com.br/dp/6556405825",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 29.99,
-          "titulo": "Alexandre e César: As vidas comparadas dos maiores guerreiros da Antiguidade",
-          "capa_url": "https://m.media-amazon.com/images/I/71F6mcw5PbL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -116,7 +114,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 30,
+          "erros_consecutivos": 31,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -131,7 +129,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 38,
+          "erros_consecutivos": 39,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -142,17 +140,15 @@
       "prioridade": 2,
       "porcentagem_alvo": 0.15,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 60,
+      "contador_falhas": 61,
       "metricas_atuais": {
-        "menor_preco_geral": 84.62,
-        "plataforma_vencedora": "amazon",
-        "media": 84.62,
-        "mediana": 84.62,
-        "mediana_por_plataforma": {
-          "amazon": 84.62
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 84.62,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -162,13 +158,13 @@
           "url": "https://www.amazon.com.br/dp/8527302829",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 84.62,
-          "titulo": "Jesus",
-          "capa_url": "https://m.media-amazon.com/images/I/51CG8vlUHBL._SL1275_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
           "plataforma": "mercado_livre",
@@ -180,7 +176,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 30,
+          "erros_consecutivos": 31,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -195,7 +191,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -210,7 +206,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -221,17 +217,15 @@
       "prioridade": 5,
       "porcentagem_alvo": 0.2,
       "alvo_real": 90,
-      "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 131,
+      "contador_falhas": 132,
       "metricas_atuais": {
-        "menor_preco_geral": 119.9,
-        "plataforma_vencedora": "amazon",
-        "media": 119.9,
-        "mediana": 119.9,
-        "mediana_por_plataforma": {
-          "amazon": 119.9
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 119.9,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -241,13 +235,13 @@
           "url": "https://www.amazon.com.br/dp/8501092215",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 119.9,
-          "titulo": "Pompeia: A vida de uma cidade romana",
-          "capa_url": "https://m.media-amazon.com/images/I/91GdEQ+oqwL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -259,7 +253,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 8,
+          "erros_consecutivos": 9,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -274,7 +268,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -285,17 +279,15 @@
       "prioridade": 5,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 96,
+      "contador_falhas": 97,
       "metricas_atuais": {
-        "menor_preco_geral": 43.82,
-        "plataforma_vencedora": "amazon",
-        "media": 43.82,
-        "mediana": 43.82,
-        "mediana_por_plataforma": {
-          "amazon": 43.82
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 43.82,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -305,13 +297,13 @@
           "url": "https://www.amazon.com.br/dp/6589705585",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 43.82,
-          "titulo": "Teogonia",
-          "capa_url": "https://m.media-amazon.com/images/I/612iQly44YL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
           "plataforma": "mercado_livre",
@@ -323,7 +315,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 27,
+          "erros_consecutivos": 28,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -338,7 +330,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -349,17 +341,15 @@
       "prioridade": 5,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 13,
+      "contador_falhas": 14,
       "metricas_atuais": {
-        "menor_preco_geral": 46.86,
-        "plataforma_vencedora": "amazon",
-        "media": 46.86,
-        "mediana": 46.86,
-        "mediana_por_plataforma": {
-          "amazon": 46.86
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 46.86,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -369,13 +359,13 @@
           "url": "https://www.amazon.com.br/dp/6589705577",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 46.86,
-          "titulo": "Trabalhos e dias",
-          "capa_url": "https://m.media-amazon.com/images/I/710VuyT7pfL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -387,7 +377,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 13,
+          "erros_consecutivos": 14,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -400,17 +390,15 @@
       "prioridade": 4,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 131,
+      "contador_falhas": 132,
       "metricas_atuais": {
-        "menor_preco_geral": 110.0,
-        "plataforma_vencedora": "amazon",
-        "media": 110.0,
-        "mediana": 110.0,
-        "mediana_por_plataforma": {
-          "amazon": 110.0
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 110.0,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -420,13 +408,13 @@
           "url": "https://www.amazon.com.br/dp/8515017857",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 110.0,
-          "titulo": "O que é a filosofia antiga?",
-          "capa_url": "https://m.media-amazon.com/images/I/719cFbD39oL._SL1066_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -438,7 +426,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 20,
+          "erros_consecutivos": 21,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -453,7 +441,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -464,17 +452,15 @@
       "prioridade": 2,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 131,
+      "contador_falhas": 132,
       "metricas_atuais": {
-        "menor_preco_geral": 36.4,
-        "plataforma_vencedora": "amazon",
-        "media": 36.4,
-        "mediana": 36.4,
-        "mediana_por_plataforma": {
-          "amazon": 36.4
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 36.4,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -484,13 +470,13 @@
           "url": "https://www.amazon.com.br/dp/B0D4WQ179K",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 36.4,
-          "titulo": "O Anticristo: Uma biografia",
-          "capa_url": "https://m.media-amazon.com/images/I/61Hl3zfqRDL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
           "plataforma": "mercado_livre",
@@ -502,7 +488,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 30,
+          "erros_consecutivos": 31,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -517,7 +503,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -530,17 +516,15 @@
       "prioridade": 2,
       "porcentagem_alvo": 0.15,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 43,
+      "contador_falhas": 44,
       "metricas_atuais": {
-        "menor_preco_geral": 76.07,
-        "plataforma_vencedora": "amazon",
-        "media": 76.07,
-        "mediana": 76.07,
-        "mediana_por_plataforma": {
-          "amazon": 76.07
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 76.07,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -550,147 +534,17 @@
           "url": "https://www.amazon.com.br/dp/8525058270",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 76.07,
-          "titulo": "Piratas no Brasil: As incríveis histórias dos ladrões dos mares que pilharam nosso litoral",
-          "capa_url": "https://m.media-amazon.com/images/I/71uNlUhq8jL._SL1360_.jpg",
-          "status": "sucesso",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
-        },
-        {
-          "plataforma": "mercado_livre",
-          "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho",
-          "pesquisa": true,
-          "comentario": "",
           "preco_atual": null,
           "titulo": null,
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
           "erros_consecutivos": 1,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
-          "top_n": 5,
-          "top_n_resultados": []
-        },
-        {
-          "plataforma": "estante_virtual",
-          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first",
-          "pesquisa": true,
-          "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
-          "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
-          "top_n": 5,
-          "top_n_resultados": []
-        }
-      ]
-    },
-    {
-      "id": "os-mitos-maias-vozes",
-      "nome": "Os Mitos Maias — Coleção Editora Vozes",
-      "prioridade": 9,
-      "porcentagem_alvo": 0.2,
-      "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
-      "comentario": "",
-      "contador_falhas": 46,
-      "metricas_atuais": {
-        "menor_preco_geral": 53.48,
-        "plataforma_vencedora": "amazon",
-        "media": 53.48,
-        "mediana": 53.48,
-        "mediana_por_plataforma": {
-          "amazon": 53.48
-        },
-        "mediana_amazon_referencia": 53.48,
-        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
-      },
-      "links": [
-        {
-          "plataforma": "amazon",
-          "url": "https://www.amazon.com.br/dp/B0GH289VSL",
-          "pesquisa": false,
-          "comentario": "",
-          "preco_atual": 53.48,
-          "titulo": "Os mitos maias: Um guia para os deuses, heróis e ancestrais",
-          "capa_url": "https://m.media-amazon.com/images/I/81Z6L62tmZL._SL1500_.jpg",
-          "status": "sucesso",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
-          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes",
-          "pesquisa": true,
-          "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 15,
-          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
-          "top_n": 5,
-          "top_n_resultados": []
-        },
-        {
-          "plataforma": "estante_virtual",
-          "url": "https://www.estantevirtual.com.br/livro/os-mitos-maias-NVV-7604-000-BK",
-          "pesquisa": false,
-          "comentario": "",
-          "preco_atual": null,
-          "titulo": null,
-          "capa_url": null,
-          "status": "erro",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
-          "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
-        }
-      ]
-    },
-    {
-      "id": "o-quinto-sol-camilla-townsend",
-      "nome": "O Quinto Sol: Uma Nova História dos Astecas — Camilla Townsend",
-      "prioridade": 2,
-      "porcentagem_alvo": 0.15,
-      "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
-      "comentario": "",
-      "contador_falhas": 131,
-      "metricas_atuais": {
-        "menor_preco_geral": 60.61,
-        "plataforma_vencedora": "amazon",
-        "media": 60.61,
-        "mediana": 60.61,
-        "mediana_por_plataforma": {
-          "amazon": 60.61
-        },
-        "mediana_amazon_referencia": 60.61,
-        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
-      },
-      "links": [
-        {
-          "plataforma": "amazon",
-          "url": "https://www.amazon.com.br/dp/8532674275",
-          "pesquisa": false,
-          "comentario": "",
-          "preco_atual": 60.61,
-          "titulo": "O quinto sol: Uma nova história dos astecas",
-          "capa_url": "https://m.media-amazon.com/images/I/71cHMhsOG7L._SL1500_.jpg",
-          "status": "sucesso",
-          "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
-        },
-        {
-          "plataforma": "mercado_livre",
-          "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend",
+          "url": "https://lista.mercadolivre.com.br/piratas-no-brasil-%E2%80%94-jean-marcel-carvalho",
           "pesquisa": true,
           "comentario": "",
           "preco_atual": null,
@@ -705,6 +559,132 @@
         },
         {
           "plataforma": "estante_virtual",
+          "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=Piratas%20no%20Brasil%20%E2%80%94%20Jean%20Marcel%20Carvalho&searchField=titulo-autor&sort=lowest-first",
+          "pesquisa": true,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 41,
+          "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
+          "top_n": 5,
+          "top_n_resultados": []
+        }
+      ]
+    },
+    {
+      "id": "os-mitos-maias-vozes",
+      "nome": "Os Mitos Maias — Coleção Editora Vozes",
+      "prioridade": 9,
+      "porcentagem_alvo": 0.2,
+      "alvo_real": null,
+      "capa_url": null,
+      "comentario": "",
+      "contador_falhas": 47,
+      "metricas_atuais": {
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
+        "mediana_amazon_referencia": 53.48,
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
+      },
+      "links": [
+        {
+          "plataforma": "amazon",
+          "url": "https://www.amazon.com.br/dp/B0GH289VSL",
+          "pesquisa": false,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
+        },
+        {
+          "plataforma": "mercado_livre",
+          "url": "https://lista.mercadolivre.com.br/os-mitos-maias-%E2%80%94-cole%C3%A7%C3%A3o-editora-vozes",
+          "pesquisa": true,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 16,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "top_n": 5,
+          "top_n_resultados": []
+        },
+        {
+          "plataforma": "estante_virtual",
+          "url": "https://www.estantevirtual.com.br/livro/os-mitos-maias-NVV-7604-000-BK",
+          "pesquisa": false,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 41,
+          "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
+        }
+      ]
+    },
+    {
+      "id": "o-quinto-sol-camilla-townsend",
+      "nome": "O Quinto Sol: Uma Nova História dos Astecas — Camilla Townsend",
+      "prioridade": 2,
+      "porcentagem_alvo": 0.15,
+      "alvo_real": null,
+      "capa_url": null,
+      "comentario": "",
+      "contador_falhas": 132,
+      "metricas_atuais": {
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
+        "mediana_amazon_referencia": 60.61,
+        "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
+      },
+      "links": [
+        {
+          "plataforma": "amazon",
+          "url": "https://www.amazon.com.br/dp/8532674275",
+          "pesquisa": false,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
+        },
+        {
+          "plataforma": "mercado_livre",
+          "url": "https://lista.mercadolivre.com.br/o-quinto-sol%3A-uma-nova-hist%C3%B3ria-dos-astecas-%E2%80%94-camilla-townsend",
+          "pesquisa": true,
+          "comentario": "",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
+          "coletado_nesta_execucao": true,
+          "erros_consecutivos": 3,
+          "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
+          "top_n": 5,
+          "top_n_resultados": []
+        },
+        {
+          "plataforma": "estante_virtual",
           "url": "https://www.estantevirtual.com.br/busca?nsCat=Natural&q=O%20Quinto%20Sol%3A%20Uma%20Nova%20Hist%C3%B3ria%20dos%20Astecas%20%E2%80%94%20Camilla%20Townsend&searchField=titulo-autor",
           "pesquisa": true,
           "comentario": "",
@@ -713,7 +693,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -726,17 +706,15 @@
       "prioridade": 3,
       "porcentagem_alvo": 0.2,
       "alvo_real": null,
-      "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "",
-      "contador_falhas": 131,
+      "contador_falhas": 132,
       "metricas_atuais": {
-        "menor_preco_geral": 137.75,
-        "plataforma_vencedora": "amazon",
-        "media": 137.75,
-        "mediana": 137.75,
-        "mediana_por_plataforma": {
-          "amazon": 137.75
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 137.75,
         "mediana_amazon_referencia_em": "2026-12-30T21:37:16-03:00"
       },
@@ -746,13 +724,13 @@
           "url": "https://www.amazon.com.br/dp/8542217497",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 137.75,
-          "titulo": "O coração do mundo: Uma nova história universal a partir da rota da seda: o encontro do oriente com o ocidente",
-          "capa_url": "https://m.media-amazon.com/images/I/A17XoJv2qjL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -764,7 +742,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 9,
+          "erros_consecutivos": 10,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -779,7 +757,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 40,
+          "erros_consecutivos": 41,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
