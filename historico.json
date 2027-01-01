@@ -496,6 +496,12 @@
         "preco": 29.99,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6556405825"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 32.02,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6556405825"
       }
     ],
     "por_plataforma": {
@@ -608,6 +614,11 @@
         {
           "timestamp": "2026-12-23T03:19:19-03:00",
           "preco": 29.99,
+          "url": "https://www.amazon.com.br/dp/6556405825"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 32.02,
           "url": "https://www.amazon.com.br/dp/6556405825"
         }
       ],
@@ -761,6 +772,11 @@
         {
           "timestamp": "2026-12-23T03:19:19-03:00",
           "preco": 29.99,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 32.02,
           "plataforma": "amazon"
         }
       ],
@@ -1016,6 +1032,12 @@
         "preco": 84.62,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8527302829"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 79.5,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8527302829"
       }
     ],
     "por_plataforma": {
@@ -1058,6 +1080,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 84.62,
+          "url": "https://www.amazon.com.br/dp/8527302829"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 79.5,
           "url": "https://www.amazon.com.br/dp/8527302829"
         }
       ],
@@ -1181,6 +1208,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 84.62,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 79.5,
           "plataforma": "amazon"
         }
       ],
@@ -2306,6 +2338,12 @@
         "preco": 46.86,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/6589705577"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 41.35,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/6589705577"
       }
     ],
     "por_plataforma": {
@@ -2418,6 +2456,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 46.86,
+          "url": "https://www.amazon.com.br/dp/6589705577"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 41.35,
           "url": "https://www.amazon.com.br/dp/6589705577"
         }
       ],
@@ -2544,6 +2587,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 46.86,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 41.35,
           "plataforma": "amazon"
         }
       ],
@@ -2778,6 +2826,12 @@
         "preco": 110.0,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8515017857"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 95.77,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8515017857"
       }
     ],
     "por_plataforma": {
@@ -2860,6 +2914,11 @@
         {
           "timestamp": "2026-12-28T23:37:01-03:00",
           "preco": 110.0,
+          "url": "https://www.amazon.com.br/dp/8515017857"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 95.77,
           "url": "https://www.amazon.com.br/dp/8515017857"
         }
       ],
@@ -3008,6 +3067,11 @@
         {
           "timestamp": "2026-12-28T23:37:01-03:00",
           "preco": 110.0,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 95.77,
           "plataforma": "amazon"
         }
       ],
@@ -3210,6 +3274,12 @@
         "preco": 36.4,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/B0D4WQ179K"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 72.8,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/B0D4WQ179K"
       }
     ],
     "por_plataforma": {
@@ -3222,6 +3292,11 @@
         {
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 36.4,
+          "url": "https://www.amazon.com.br/dp/B0D4WQ179K"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 72.8,
           "url": "https://www.amazon.com.br/dp/B0D4WQ179K"
         }
       ],
@@ -3265,6 +3340,11 @@
         {
           "timestamp": "2026-11-19T14:33:00-03:00",
           "preco": 36.4,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 72.8,
           "plataforma": "amazon"
         }
       ],
@@ -4332,6 +4412,12 @@
         "preco": 137.75,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8542217497"
+      },
+      {
+        "timestamp": "2027-01-01T13:53:45-03:00",
+        "preco": 145.18,
+        "plataforma": "amazon",
+        "url": "https://www.amazon.com.br/dp/8542217497"
       }
     ],
     "por_plataforma": {
@@ -4379,6 +4465,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 137.75,
+          "url": "https://www.amazon.com.br/dp/8542217497"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 145.18,
           "url": "https://www.amazon.com.br/dp/8542217497"
         }
       ],
@@ -4492,6 +4583,11 @@
         {
           "timestamp": "2026-12-30T21:37:16-03:00",
           "preco": 137.75,
+          "plataforma": "amazon"
+        },
+        {
+          "timestamp": "2027-01-01T13:53:45-03:00",
+          "preco": 145.18,
           "plataforma": "amazon"
         }
       ],
