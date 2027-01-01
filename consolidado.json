@@ -1,8 +1,8 @@
 {
-  "ultima_atualizacao": "2026-12-31T13:38:21-03:00",
+  "ultima_atualizacao": "2026-12-31T21:56:20-03:00",
   "estatisticas_gerais": {
     "total_produtos": 12,
-    "produtos_com_preco": 1,
+    "produtos_com_preco": 0,
     "produtos_com_falha": 12
   },
   "produtos": [
@@ -12,17 +12,15 @@
       "prioridade": 1,
       "porcentagem_alvo": 0.1,
       "alvo_real": 55,
-      "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
+      "capa_url": null,
       "comentario": "É o primeiro, prioridade máxima antes da viagem",
-      "contador_falhas": 65,
+      "contador_falhas": 66,
       "metricas_atuais": {
-        "menor_preco_geral": 60.49,
-        "plataforma_vencedora": "amazon",
-        "media": 60.49,
-        "mediana": 60.49,
-        "mediana_por_plataforma": {
-          "amazon": 60.49
-        },
+        "menor_preco_geral": null,
+        "plataforma_vencedora": null,
+        "media": null,
+        "mediana": null,
+        "mediana_por_plataforma": {},
         "mediana_amazon_referencia": 60.49,
         "mediana_amazon_referencia_em": "2026-12-31T13:38:21-03:00"
       },
@@ -32,13 +30,13 @@
           "url": "https://www.amazon.com.br/dp/8531613930",
           "pesquisa": false,
           "comentario": "",
-          "preco_atual": 60.49,
-          "titulo": "Roma: A história de um império",
-          "capa_url": "https://m.media-amazon.com/images/I/91xZ3sxU5jL._SL1500_.jpg",
-          "status": "sucesso",
+          "preco_atual": null,
+          "titulo": null,
+          "capa_url": null,
+          "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 0,
-          "erro": null
+          "erros_consecutivos": 1,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -50,7 +48,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -65,7 +63,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -80,7 +78,7 @@
       "alvo_real": 29,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -101,7 +99,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -114,7 +112,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -129,7 +127,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 39,
+          "erros_consecutivos": 40,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -142,7 +140,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 61,
+      "contador_falhas": 62,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -163,7 +161,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
         },
         {
@@ -176,7 +174,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -191,7 +189,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 3,
           "top_n_resultados": []
@@ -206,7 +204,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -219,7 +217,7 @@
       "alvo_real": 90,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -240,7 +238,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -253,7 +251,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 9,
+          "erros_consecutivos": 10,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -268,7 +266,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -281,7 +279,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 97,
+      "contador_falhas": 98,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -302,8 +300,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 2,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -315,7 +313,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 28,
+          "erros_consecutivos": 29,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -330,7 +328,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -343,7 +341,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 14,
+      "contador_falhas": 15,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -364,7 +362,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -377,7 +375,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 14,
+          "erros_consecutivos": 15,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -392,7 +390,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -413,7 +411,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -426,7 +424,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 21,
+          "erros_consecutivos": 22,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 7,
           "top_n_resultados": []
@@ -441,7 +439,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -454,7 +452,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -475,8 +473,8 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
-          "erro": "Amazon retornou uma página de verificação anti-bot (CAPTCHA/Robot Check)"
+          "erros_consecutivos": 2,
+          "erro": "HTTPError: HTTP Error 503: "
         },
         {
           "plataforma": "mercado_livre",
@@ -488,7 +486,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 31,
+          "erros_consecutivos": 32,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -503,7 +501,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -518,7 +516,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 44,
+      "contador_falhas": 45,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -539,7 +537,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -552,7 +550,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 2,
+          "erros_consecutivos": 3,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -567,7 +565,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -582,7 +580,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 47,
+      "contador_falhas": 48,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -603,7 +601,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -616,7 +614,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 16,
+          "erros_consecutivos": 17,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -631,7 +629,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
@@ -644,7 +642,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -665,7 +663,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -678,7 +676,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 3,
+          "erros_consecutivos": 4,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 5,
           "top_n_resultados": []
@@ -693,7 +691,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: ",
           "top_n": 5,
           "top_n_resultados": []
@@ -708,7 +706,7 @@
       "alvo_real": null,
       "capa_url": null,
       "comentario": "",
-      "contador_falhas": 132,
+      "contador_falhas": 133,
       "metricas_atuais": {
         "menor_preco_geral": null,
         "plataforma_vencedora": null,
@@ -729,7 +727,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 1,
+          "erros_consecutivos": 2,
           "erro": "HTTPError: HTTP Error 503: "
         },
         {
@@ -742,7 +740,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 10,
+          "erros_consecutivos": 11,
           "erro": "Tentativa desktop: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado.. Tentativa móvel: A busca carregou, mas nenhum card de anúncio foi encontrado. Os resultados podem estar vazios, bloqueados ou com o layout alterado..",
           "top_n": 3,
           "top_n_resultados": []
@@ -757,7 +755,7 @@
           "capa_url": null,
           "status": "erro",
           "coletado_nesta_execucao": true,
-          "erros_consecutivos": 41,
+          "erros_consecutivos": 42,
           "erro": "Falha HTTP na Estante Virtual: HTTP Error 403: "
         }
       ]
