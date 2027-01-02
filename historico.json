@@ -2870,6 +2870,12 @@
         "preco": 109.98,
         "plataforma": "amazon",
         "url": "https://www.amazon.com.br/dp/8515017857"
+      },
+      {
+        "timestamp": "2027-01-02T12:33:38-03:00",
+        "preco": 42.0,
+        "plataforma": "mercado_livre",
+        "url": "https://lista.mercadolivre.com.br/o-que-%C3%A9-a-filosofia-antiga%3F-%E2%80%94-pierre-hadot"
       }
     ],
     "por_plataforma": {
